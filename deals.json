@@ -1,5 +1,125 @@
 [
   {
+    "name": "Happiness Vault",
+    "appStoreId": "6825112976",
+    "appStoreUrl": "https://apps.apple.com/us/app/happiness-vault/id6825112976?uo=4",
+    "developer": "Kelly Louise Remnant",
+    "category": "Lifestyle",
+    "price": "Free",
+    "hasIAP": true,
+    "iapVerifiedDate": "2026-11-29",
+    "adsFree": true,
+    "adsCheckMethod": "listing+description",
+    "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/bd/bc/4a/bdbc4a8e-da64-f7bd-58e8-1efee13dc591/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
+    "oneLine": "Collect what makes you happy — cafés, books, walks and plans — then set gentle intentions to make more time for them.",
+    "deal": {
+      "dateFound": "2026-11-29",
+      "offer": "FREE Unlimited Lifetime (normally $12.00): comment on the dev's r/AppGiveaway post and they'll send you a link — limited number, and the dev hit a messaging limit so codes are going out through tomorrow; may be exhausted — verify before grabbing. Collect cafés, books, walks and plans, set gentle intentions, no account, your vault lives on your device. No ratings yet — brand-new.",
+      "expiry": "unknown (limited number — dev sending codes through tomorrow, verify before grabbing)",
+      "source": "https://www.reddit.com/r/AppGiveaway/comments/1y87899/ios_12_free_lifetime_unlimited_happiness_vault/",
+      "wasPrice": "$12.00",
+      "dealKind": "free-unlock",
+      "firstTimeFree": false,
+      "lastChecked": "2026-11-29"
+    }
+  },
+  {
+    "name": "WalkTheTalk: Step Challenges",
+    "appStoreId": "6823185571",
+    "appStoreUrl": "https://apps.apple.com/us/app/walkthetalk-step-challenges/id6823185571?uo=4",
+    "developer": "APEX SOLUTIONS LAB S.R.L.",
+    "category": "Health & Fitness",
+    "price": "Free",
+    "hasIAP": true,
+    "iapVerifiedDate": "2026-11-29",
+    "adsFree": true,
+    "adsCheckMethod": "listing+description",
+    "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a3/05/e5/a305e579-03e7-4ddd-4cb4-4f099bd7d9c1/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.jpg",
+    "oneLine": "Step challenges with friends — weekly challenges, leagues, private groups and duels, counted straight from Apple Health.",
+    "deal": {
+      "dateFound": "2026-11-29",
+      "offer": "FREE WalkTheTalk Pro Lifetime (normally $5.99): comment on the dev's r/AppGiveaway post and they'll reach out with instructions. Weekly step challenges, leagues, private groups and 1-on-1 duels — steps counted from Apple Health, no subscription. No ratings yet — brand-new, but the dev is actively replying.",
+      "expiry": "unknown (dev giveaway, comment for instructions — verify before grabbing)",
+      "source": "https://www.reddit.com/r/AppGiveaway/comments/1y7zx2c/ios_599_free_lifetime_walkthetalk_step_challenges/",
+      "wasPrice": "$5.99",
+      "dealKind": "free-unlock",
+      "firstTimeFree": false,
+      "lastChecked": "2026-11-29"
+    }
+  },
+  {
+    "name": "Ailyn: Cycle-Syncing",
+    "appStoreId": "6800214297",
+    "appStoreUrl": "https://apps.apple.com/us/app/ailyn-cycle-syncing/id6800214297?uo=4",
+    "developer": "Ankita Satpathy",
+    "category": "Health & Fitness",
+    "price": "Free",
+    "hasIAP": true,
+    "iapVerifiedDate": "2026-11-29",
+    "adsFree": true,
+    "adsCheckMethod": "listing+description",
+    "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f4/9b/b1/f49bb1db-2cdb-c56f-2c1d-baaa901f5d5b/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.jpg",
+    "oneLine": "Cycle-synced wellness companion — daily guidance, phase-matched food and training, journaling, all on-device with no account.",
+    "deal": {
+      "dateFound": "2026-11-29",
+      "offer": "FREE Ailyn Premium Lifetime (normally $39.99): comment on the dev's r/AppGiveaway post and they'll DM you a code. Cycle-synced daily guidance, phase-matched nutrition and training, journaling and reflections — everything on-device, no account, collects no data. Requires iOS 26. No ratings yet — brand-new, but the dev is actively sending codes.",
+      "expiry": "unknown (dev giveaway, comment for a code — verify before grabbing)",
+      "source": "https://www.reddit.com/r/AppGiveaway/comments/1y89ly8/ios_3999_free_lifetime_i_built_ailyn_a_private/",
+      "wasPrice": "$39.99",
+      "dealKind": "free-unlock",
+      "firstTimeFree": false,
+      "lastChecked": "2026-11-29"
+    }
+  },
+  {
+    "name": "Kilogrid",
+    "appStoreId": "6836591063",
+    "appStoreUrl": "https://apps.apple.com/us/app/kilogrid/id6836591063?uo=4",
+    "developer": "Lei Gao",
+    "category": "Navigation",
+    "price": "Free",
+    "hasIAP": false,
+    "iapVerifiedDate": "2026-11-29",
+    "adsFree": true,
+    "adsCheckMethod": "listing+description",
+    "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/4f/eb/cb/4febcb2b-e8ad-cf9a-3fca-95d652f22f7e/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.jpg",
+    "oneLine": "MGRS & UTM land navigation — grid maps, offline maps, waypoints and Apple Watch, no ads, no account.",
+    "deal": {
+      "dateFound": "2026-11-29",
+      "offer": "Full app FREE (was $12.90): MGRS/UTM land navigation — grid map, offline maps, waypoints, Apple Watch. No ads, no account, no tracking. No ratings yet — brand-new, but the free price is confirmed on the live listing.",
+      "expiry": "unknown (gone-free price drop — verify before grabbing)",
+      "source": "https://www.reddit.com/r/AppGiveaway/comments/1y8e4a9/ios_kilogrid_1290_free_mgrsutm_land_navigation/",
+      "wasPrice": "$12.90",
+      "dealKind": "gone-free",
+      "firstTimeFree": true,
+      "lastChecked": "2026-11-29"
+    }
+  },
+  {
+    "name": "Diana's Animals Stickers",
+    "appStoreId": "1170837414",
+    "appStoreUrl": "https://apps.apple.com/us/app/dianas-animals-stickers/id1170837414?uo=4",
+    "developer": "Happy Orca LLC",
+    "category": "Stickers",
+    "price": "Free",
+    "hasIAP": false,
+    "iapVerifiedDate": "2026-11-29",
+    "adsFree": true,
+    "adsCheckMethod": "listing+description",
+    "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a5/94/1f/a5941f1f-6fdc-ead5-1d92-6756cf1ee981/iMessage_App_Icon-0-0-1x_U007emarketing-0-85-181.png/100x100bb.jpg",
+    "oneLine": "72 hand-designed low-poly animal stickers for iMessage — peel, place and stick, with animated GIFs included.",
+    "deal": {
+      "dateFound": "2026-11-29",
+      "offer": "Full sticker pack FREE (was $0.99): 72 hand-designed low-poly animal stickers for iMessage — peel, place and stick, animated GIFs included. 5.0 stars (10 ratings). No in-app purchases, collects no data.",
+      "expiry": "unknown (gone-free price drop — verify before grabbing)",
+      "source": "https://360-reader.com/paid-iphone-apps-gone-free/",
+      "wasPrice": "$0.99",
+      "dealKind": "gone-free",
+      "firstTimeFree": true,
+      "lastChecked": "2026-11-29"
+    }
+  },
+  {
     "name": "Goal Setting - Maseer",
     "appStoreId": "6769218083",
     "appStoreUrl": "https://apps.apple.com/us/app/goal-setting-maseer/id6769218083?uo=4",
@@ -20,7 +140,7 @@
       "wasPrice": "$49.99",
       "dealKind": "free-unlock",
       "firstTimeFree": false,
-      "lastChecked": "2026-11-28"
+      "lastChecked": "2026-11-29"
     }
   },
   {
@@ -72,30 +192,6 @@
     }
   },
   {
-    "name": "Lara's Coloring Zoo: Kids Art",
-    "appStoreId": "6806780575",
-    "appStoreUrl": "https://apps.apple.com/us/app/laras-coloring-zoo-kids-art/id6806780575?uo=4",
-    "developer": "Sasa Kolda",
-    "category": "Education",
-    "price": "Free",
-    "hasIAP": true,
-    "iapVerifiedDate": "2026-11-27",
-    "adsFree": true,
-    "adsCheckMethod": "listing+description",
-    "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f2/50/c2/f250c25b-ef26-b2d3-e9d2-fff44d1ec31d/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
-    "oneLine": "Hand-drawn coloring book for little hands — 12 animals, crayon, brush and pencil tools, 100% offline, zero ads.",
-    "deal": {
-      "dateFound": "2026-11-27",
-      "offer": "FREE Lifetime unlock (normally $9.99): the Premium IAP shows $0.00 on the live App Store listing right now — download the free app, tap a locked animal, pass the grown-ups math gate, then tap 'Unlock Full Zoo Forever — $0.00'. 12 hand-drawn animals, 100% offline, zero ads, zero subscriptions. No ratings yet — brand-new app, but the $0.00 price is confirmed on the listing itself.",
-      "expiry": "Nov 28, 2026 (48-hour Black Friday window, Fri-Sat)",
-      "source": "https://www.threads.com/@babynewtapps/post/DgPf2o1kVWx",
-      "wasPrice": "$9.99",
-      "dealKind": "free-unlock",
-      "firstTimeFree": false,
-      "lastChecked": "2026-11-28"
-    }
-  },
-  {
     "name": "Abvy: BAC Calculator & Tracker",
     "appStoreId": "6822179029",
     "appStoreUrl": "https://apps.apple.com/us/app/abvy-bac-calculator-tracker/id6822179029?uo=4",
@@ -116,7 +212,7 @@
       "wasPrice": "$29.99",
       "dealKind": "free-unlock",
       "firstTimeFree": false,
-      "lastChecked": "2026-11-27"
+      "lastChecked": "2026-11-29"
     }
   },
   {
@@ -164,7 +260,7 @@
       "wasPrice": "$29.99",
       "dealKind": "free-unlock",
       "firstTimeFree": false,
-      "lastChecked": "2026-11-28"
+      "lastChecked": "2026-11-29"
     }
   },
   {
@@ -188,7 +284,7 @@
       "wasPrice": "$2.99",
       "dealKind": "gone-free",
       "firstTimeFree": true,
-      "lastChecked": "2026-11-27"
+      "lastChecked": "2026-11-29"
     }
   },
   {
@@ -212,7 +308,7 @@
       "wasPrice": "$19.99",
       "dealKind": "free-unlock",
       "firstTimeFree": false,
-      "lastChecked": "2026-11-28"
+      "lastChecked": "2026-11-29"
     }
   },
   {
@@ -236,7 +332,7 @@
       "wasPrice": "$24.99",
       "dealKind": "free-unlock",
       "firstTimeFree": false,
-      "lastChecked": "2026-11-28"
+      "lastChecked": "2026-11-29"
     }
   },
   {
@@ -1642,7 +1738,7 @@
       "wasPrice": "US$29.99",
       "dealKind": "free-unlock",
       "firstTimeFree": false,
-      "lastChecked": "2026-11-24"
+      "lastChecked": "2026-11-29"
     }
   },
   {
@@ -1826,7 +1922,7 @@
       "wasPrice": "$2.99",
       "dealKind": "gone-free",
       "firstTimeFree": true,
-      "lastChecked": "2026-11-19"
+      "lastChecked": "2026-11-29"
     }
   },
   {
