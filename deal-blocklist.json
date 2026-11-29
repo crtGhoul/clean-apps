@@ -208,5 +208,10 @@
     "name": "Spamveto: Spam Call Blocker",
     "reason": "expired: stated promo Nov 18-25 ended; Go Lifetime now $29.99 on live US listing, no $0.00 option (verified 2026-11-26)",
     "dateBlocked": "2026-11-26"
+  },
+  {
+    "name": "Lara's Coloring Zoo: Kids Art",
+    "reason": "expired: 48-hour Black Friday window ended Nov 28, 2026 — Premium IAP back to $9.99 on live US listing (verified 2026-11-29)",
+    "dateBlocked": "2026-11-29"
   }
 ]
