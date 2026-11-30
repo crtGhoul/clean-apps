@@ -1,5 +1,173 @@
 [
   {
+    "name": "OneMusic: Offline Player",
+    "appStoreId": "6796222344",
+    "appStoreUrl": "https://apps.apple.com/us/app/onemusic-offline-player/id6796222344?uo=4",
+    "developer": "Freedom Dimension (shenzhen) Technology Co., Ltd",
+    "category": "Music",
+    "price": "Free",
+    "hasIAP": true,
+    "iapVerifiedDate": "2026-11-30",
+    "adsFree": true,
+    "adsCheckMethod": "listing+description",
+    "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a3/c1/92/a3c192ac-a7ca-a28f-f0cf-34fa54d9efaf/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
+    "oneLine": "Your own music, offline — import DRM-free audio, lyrics, EQ and playlists, no account, no ads.",
+    "deal": {
+      "dateFound": "2026-11-30",
+      "offer": "FREE OneMusic Pro Lifetime (Black Friday, Nov 27-30): the Pro Lifetime IAP shows $0.00 on the live App Store listing — import your own DRM-free music, play offline with lyrics, EQ, playlists and CarPlay, no account, no ads, collects no data. 5.0 stars (1 rating).",
+      "expiry": "Nov 30, 2026 (Black Friday window Nov 27-30 - last day)",
+      "source": "https://press.oneapps.studio/black-friday-2026/",
+      "wasPrice": null,
+      "dealKind": "free-unlock",
+      "firstTimeFree": false,
+      "lastChecked": "2026-11-30"
+    }
+  },
+  {
+    "name": "OneOpen: File Viewer",
+    "appStoreId": "6792251542",
+    "appStoreUrl": "https://apps.apple.com/us/app/oneopen-file-viewer/id6792251542?uo=4",
+    "developer": "Freedom Dimension (shenzhen) Technology Co., Ltd",
+    "category": "Productivity",
+    "price": "Free",
+    "hasIAP": true,
+    "iapVerifiedDate": "2026-11-30",
+    "adsFree": true,
+    "adsCheckMethod": "listing+description",
+    "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b9/22/8f/b9228fef-ffbb-9a3a-6b56-6f57663de8dc/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
+    "oneLine": "Open anything — documents, CAD drawings, 3D models and archives, all offline, no account, no ads.",
+    "deal": {
+      "dateFound": "2026-11-30",
+      "offer": "FREE Advanced Access Lifetime (Black Friday, Nov 27-30): the Advanced Access Lifetime IAP shows $0.00 on the live App Store listing — open documents, CAD drawings, 3D models and archives (ZIP/7Z/RAR), no account, no ads, collects no data. No ratings yet - brand-new, but the $0.00 price is confirmed on the listing itself.",
+      "expiry": "Nov 30, 2026 (Black Friday window Nov 27-30 - last day)",
+      "source": "https://press.oneapps.studio/black-friday-2026/",
+      "wasPrice": null,
+      "dealKind": "free-unlock",
+      "firstTimeFree": false,
+      "lastChecked": "2026-11-30"
+    }
+  },
+  {
+    "name": "OneTune: Instrument Tuner",
+    "appStoreId": "6789659103",
+    "appStoreUrl": "https://apps.apple.com/us/app/onetune-instrument-tuner/id6789659103?uo=4",
+    "developer": "Freedom Dimension (shenzhen) Technology Co., Ltd",
+    "category": "Music",
+    "price": "Free",
+    "hasIAP": true,
+    "iapVerifiedDate": "2026-11-30",
+    "adsFree": true,
+    "adsCheckMethod": "listing+description",
+    "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/45/87/e6/4587e626-a9a2-bafd-4f09-7af5517b7811/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
+    "oneLine": "Offline tuner, metronome and score library — 49 instrument presets, widgets, no account, no ads.",
+    "deal": {
+      "dateFound": "2026-11-30",
+      "offer": "FREE OneTune Pro Lifetime (Black Friday, Nov 27-30): the Pro Lifetime IAP shows $0.00 on the live App Store listing — offline tuner with 49 instrument presets, metronome, score annotation and widgets, no account, no ads, collects no data. No ratings yet - brand-new, but the $0.00 price is confirmed on the listing itself.",
+      "expiry": "Nov 30, 2026 (Black Friday window Nov 27-30 - last day)",
+      "source": "https://press.oneapps.studio/black-friday-2026/",
+      "wasPrice": null,
+      "dealKind": "free-unlock",
+      "firstTimeFree": false,
+      "lastChecked": "2026-11-30"
+    }
+  },
+  {
+    "name": "Inky Habits: Daily Tracker",
+    "appStoreId": "6788409678",
+    "appStoreUrl": "https://apps.apple.com/us/app/inky-habits-daily-tracker/id6788409678?uo=4",
+    "developer": "Freedom Dimension (shenzhen) Technology Co., Ltd",
+    "category": "Productivity",
+    "price": "Free",
+    "hasIAP": true,
+    "iapVerifiedDate": "2026-11-30",
+    "adsFree": true,
+    "adsCheckMethod": "listing+description",
+    "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/97/10/44/9710444e-1e98-0e7f-875f-376670e9a543/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
+    "oneLine": "Habit tracking with a little ink drop that stamps your day — no account, no ads, no streak guilt.",
+    "deal": {
+      "dateFound": "2026-11-30",
+      "offer": "FREE Inky Habits Pro Lifetime (Black Friday, Nov 27-30): the Pro Lifetime IAP shows $0.00 on the live App Store listing — unlimited habits and all stats are free; Pro adds extra Inky looks and alternate app icons. No account, no ads, widgets and Apple Watch. 5.0 stars (1 rating).",
+      "expiry": "Nov 30, 2026 (Black Friday window Nov 27-30 - last day)",
+      "source": "https://press.oneapps.studio/black-friday-2026/",
+      "wasPrice": null,
+      "dealKind": "free-unlock",
+      "firstTimeFree": false,
+      "lastChecked": "2026-11-30"
+    }
+  },
+  {
+    "name": "OneFocus: Deep Work",
+    "appStoreId": "6790143964",
+    "appStoreUrl": "https://apps.apple.com/us/app/onefocus-deep-work/id6790143964?uo=4",
+    "developer": "Freedom Dimension (shenzhen) Technology Co., Ltd",
+    "category": "Productivity",
+    "price": "Free",
+    "hasIAP": true,
+    "iapVerifiedDate": "2026-11-30",
+    "adsFree": true,
+    "adsCheckMethod": "listing+description",
+    "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f6/9d/de/f69dde07-3545-b8fc-879c-1602f325b861/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
+    "oneLine": "Focus timer with real app and website blocking — local sounds, private sync, no account, no ads.",
+    "deal": {
+      "dateFound": "2026-11-30",
+      "offer": "FREE OneFocus Pro Lifetime (normally $9.99, Black Friday Nov 27-30): the Pro Lifetime IAP shows $0.00 on the live App Store listing — focus timer with Screen Time app and website blocking, local sounds, private iCloud sync, no account, no ads, collects no data. No ratings yet - brand-new, but the $0.00 price is confirmed on the listing itself.",
+      "expiry": "Nov 30, 2026 (Black Friday window Nov 27-30 - last day)",
+      "source": "https://press.oneapps.studio/black-friday-2026/",
+      "wasPrice": "$9.99",
+      "dealKind": "free-unlock",
+      "firstTimeFree": false,
+      "lastChecked": "2026-11-30"
+    }
+  },
+  {
+    "name": "Patterns: Daily Habits",
+    "appStoreId": "6825272206",
+    "appStoreUrl": "https://apps.apple.com/us/app/patterns-daily-habits/id6825272206?uo=4",
+    "developer": "Carl Topham",
+    "category": "Productivity",
+    "price": "Free",
+    "hasIAP": true,
+    "iapVerifiedDate": "2026-11-29",
+    "adsFree": true,
+    "adsCheckMethod": "listing+description",
+    "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e3/80/3f/e3803fd5-47f5-f1b4-8e85-f523681d99ce/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
+    "oneLine": "Privacy-focused habit tracker — habits as a journey with XP, streaks and landmarks, no account, no ads.",
+    "deal": {
+      "dateFound": "2026-11-29",
+      "offer": "FREE Patterns Pro (normally $4.99): the Pro IAP shows $0.00 on the live App Store listing — unlimited habits, insights, holiday mode, no subscription. Free tier covers 5 habits. No account, no ads, no tracking. No ratings yet — brand-new, but the $0.00 price is confirmed on the listing itself.",
+      "expiry": "unknown (Black Friday promo — verify before grabbing)",
+      "source": "@freegames",
+      "wasPrice": "$4.99",
+      "dealKind": "free-unlock",
+      "firstTimeFree": false,
+      "lastChecked": "2026-11-29"
+    }
+  },
+  {
+    "name": "Spheroid - Easy Disco Arcade",
+    "appStoreId": "6827594308",
+    "appStoreUrl": "https://apps.apple.com/us/app/spheroid-easy-disco-arcade/id6827594308?uo=4",
+    "developer": "the agile squad GmbH",
+    "category": "Games",
+    "price": "Free",
+    "hasIAP": false,
+    "iapVerifiedDate": "2026-11-29",
+    "adsFree": true,
+    "adsCheckMethod": "listing+description",
+    "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/cd/a3/41/cda341be-abb2-a38c-d1b1-c331ea599ff9/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/100x100bb.jpg",
+    "oneLine": "Neon tilt-marble arcade — 47 levels across 6 worlds, 6 bosses, 4 difficulty levels, no ads, no in-app purchases.",
+    "deal": {
+      "dateFound": "2026-11-29",
+      "offer": "Full game FREE (was $1.99): tilt your marble across floating neon tracks — 47 levels, 6 worlds, 6 bosses, power-ups, 4 difficulty levels up to Rage Mode. No ads, no in-app purchases, collects no data. No ratings yet — brand-new, but the free price is confirmed on the live listing.",
+      "expiry": "unknown (gone-free price drop — verify before grabbing)",
+      "source": "@freegames",
+      "wasPrice": "$1.99",
+      "dealKind": "gone-free",
+      "firstTimeFree": true,
+      "lastChecked": "2026-11-29"
+    }
+  },
+  {
     "name": "Happiness Vault",
     "appStoreId": "6825112976",
     "appStoreUrl": "https://apps.apple.com/us/app/happiness-vault/id6825112976?uo=4",
@@ -15,12 +183,12 @@
     "deal": {
       "dateFound": "2026-11-29",
       "offer": "FREE Unlimited Lifetime (normally $12.00): comment on the dev's r/AppGiveaway post and they'll send you a link — limited number, and the dev hit a messaging limit so codes are going out through tomorrow; may be exhausted — verify before grabbing. Collect cafés, books, walks and plans, set gentle intentions, no account, your vault lives on your device. No ratings yet — brand-new.",
-      "expiry": "unknown (limited number — dev sending codes through tomorrow, verify before grabbing)",
+      "expiry": "unknown (limited number - dev was sending codes through Nov 30, verify before grabbing)",
       "source": "https://www.reddit.com/r/AppGiveaway/comments/1y87899/ios_12_free_lifetime_unlimited_happiness_vault/",
       "wasPrice": "$12.00",
       "dealKind": "free-unlock",
       "firstTimeFree": false,
-      "lastChecked": "2026-11-29"
+      "lastChecked": "2026-11-30"
     }
   },
   {
@@ -164,7 +332,7 @@
       "wasPrice": null,
       "dealKind": "free-unlock",
       "firstTimeFree": false,
-      "lastChecked": "2026-11-28"
+      "lastChecked": "2026-11-30"
     }
   },
   {
@@ -188,7 +356,7 @@
       "wasPrice": null,
       "dealKind": "free-unlock",
       "firstTimeFree": false,
-      "lastChecked": "2026-11-28"
+      "lastChecked": "2026-11-30"
     }
   },
   {
@@ -207,12 +375,12 @@
     "deal": {
       "dateFound": "2026-11-27",
       "offer": "FREE Abvy Plus Lifetime (normally $29.99): the Lifetime IAP shows $0.00 on the live App Store listing — download, go to Settings → Abvy Plus → Lifetime for $0.00. Log drinks, see your estimated BAC and sober time, set a personal limit. No account, no ads. 18+ only. No ratings yet — brand-new app, updated today, but the $0.00 price is confirmed on the listing itself.",
-      "expiry": "48 hours from Nov 27, 2026",
+      "expiry": "unknown (was 48h from Nov 27 - Lifetime still $0.00 on the live listing Nov 30, verify before grabbing)",
       "source": "https://www.reddit.com/r/AppGiveaway/comments/1y6vm38/ios_2999_free_lifetime_abvy_track_your_drinks_and/",
       "wasPrice": "$29.99",
       "dealKind": "free-unlock",
       "firstTimeFree": false,
-      "lastChecked": "2026-11-29"
+      "lastChecked": "2026-11-30"
     }
   },
   {
@@ -260,7 +428,7 @@
       "wasPrice": "$29.99",
       "dealKind": "free-unlock",
       "firstTimeFree": false,
-      "lastChecked": "2026-11-29"
+      "lastChecked": "2026-11-30"
     }
   },
   {
@@ -284,7 +452,7 @@
       "wasPrice": "$2.99",
       "dealKind": "gone-free",
       "firstTimeFree": true,
-      "lastChecked": "2026-11-29"
+      "lastChecked": "2026-11-30"
     }
   },
   {
@@ -308,7 +476,7 @@
       "wasPrice": "$19.99",
       "dealKind": "free-unlock",
       "firstTimeFree": false,
-      "lastChecked": "2026-11-29"
+      "lastChecked": "2026-11-30"
     }
   },
   {
@@ -326,13 +494,13 @@
     "oneLine": "Interval timer with a voice coach — HIIT, Tabata, EMOM, yoga and stretching, no ads, no account, works with Apple Watch.",
     "deal": {
       "dateFound": "2026-11-24",
-      "offer": "FREE Lifetime unlock (Ares Plus Forever, normally $24.99): first 100 people — comment on the dev's r/AppGiveaway post and DM for a personal link. Voice-coach interval timer for HIIT, Tabata, yoga and stretching. 5.0 stars (26 ratings). No ads, no account needed. Note: the separate public code ARESREDDIT is a 1-year offer, not lifetime.",
+      "offer": "FREE Lifetime unlock (Ares Plus Forever, normally $24.99): first 100 people — comment on the dev's r/AppGiveaway post and DM for a personal link. Voice-coach interval timer for HIIT, Tabata, yoga and stretching. 5.0 stars (26 ratings). No ads, no account needed. Note: the separate public code ARESREDDIT is a 1-year offer, not lifetime. Note: first-100 limit may be reached (105 comments, OP never confirmed) - may be exhausted, verify before grabbing.",
       "expiry": "unknown (first 100 people — verify before grabbing)",
       "source": "https://www.reddit.com/r/AppGiveaway/comments/1y4bd4x/ios_2499_free_lifetime_ares_interval_timer_with_a/",
       "wasPrice": "$24.99",
       "dealKind": "free-unlock",
       "firstTimeFree": false,
-      "lastChecked": "2026-11-29"
+      "lastChecked": "2026-11-30"
     }
   },
   {
@@ -3477,7 +3645,7 @@
       "wasPrice": "$79.99",
       "dealKind": "free-unlock",
       "firstTimeFree": false,
-      "lastChecked": "2026-11-24"
+      "lastChecked": "2026-11-30"
     }
   },
   {
