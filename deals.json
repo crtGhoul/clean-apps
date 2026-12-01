@@ -1,122 +1,146 @@
 [
   {
-    "name": "OneMusic: Offline Player",
-    "appStoreId": "6796222344",
-    "appStoreUrl": "https://apps.apple.com/us/app/onemusic-offline-player/id6796222344?uo=4",
-    "developer": "Freedom Dimension (shenzhen) Technology Co., Ltd",
+    "name": "FOOD IQ: AI Calorie Tracker",
+    "appStoreId": "6751585624",
+    "appStoreUrl": "https://apps.apple.com/us/app/ai-calorie-tracker-food-iq/id6751585624?uo=4",
+    "developer": "Maria Luisa Baron",
+    "category": "Health & Fitness",
+    "price": "Free",
+    "hasIAP": true,
+    "iapVerifiedDate": "2026-12-01",
+    "adsFree": true,
+    "adsCheckMethod": "listing+description",
+    "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/87/85/c9/8785c97a-480c-be26-9bc0-3dc87140aa3f/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.jpg",
+    "oneLine": "Snap a photo of your meal — AI estimates calories and macros in seconds, no food-database searching.",
+    "deal": {
+      "dateFound": "2026-12-01",
+      "offer": "FREE Lifetime access (normally $24.99): grab a free AppHunt offer code — 27,646 of 30,000 codes left, redeem by Apr 28, 2027. Snap a photo of your meal and AI estimates calories and macros in seconds, no searching food databases. 4.8 stars (163 ratings). Sign in free on AppHunt to reveal the code, then redeem in the App Store.",
+      "expiry": "Apr 28, 2027 (redeem AppHunt code by this date)",
+      "source": "https://apphunt.app/app/ai-food-scanner-food-iq-diet",
+      "wasPrice": "$24.99",
+      "dealKind": "free-unlock",
+      "firstTimeFree": false,
+      "lastChecked": "2026-12-01"
+    }
+  },
+  {
+    "name": "70mm: MKV Video Player",
+    "appStoreId": "6813558062",
+    "appStoreUrl": "https://apps.apple.com/us/app/70mm-mkv-video-media-player/id6813558062?uo=4",
+    "developer": "Glory Mae Dagapioso",
+    "category": "Entertainment",
+    "price": "Free",
+    "hasIAP": true,
+    "iapVerifiedDate": "2026-12-01",
+    "adsFree": true,
+    "adsCheckMethod": "listing+description",
+    "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/3b/34/b3/3b34b30e-e6e3-5b26-8a50-7c945d89afdd/AppIcon-0-0-1x_U007epad-0-1-P3-85-220.png/100x100bb.jpg",
+    "oneLine": "Plays the videos other players won't open — MKV, AVI, WMV from your NAS or on your TV, no ads, no account.",
+    "deal": {
+      "dateFound": "2026-12-01",
+      "offer": "FREE 70mm Pro Lifetime (normally $14.99): grab a free AppHunt offer code — 13,940 of 15,000 codes left, redeem by Mar 1, 2027. Plays MKV, AVI, WMV and more from your NAS or on your TV, no ads, no account. 5.0 stars (4 ratings). Needs iOS 26. Sign in free on AppHunt to reveal the code, then redeem in the App Store.",
+      "expiry": "Mar 1, 2027 (redeem AppHunt code by this date)",
+      "source": "https://apphunt.app/app/70mm-pro",
+      "wasPrice": "$14.99",
+      "dealKind": "free-unlock",
+      "firstTimeFree": false,
+      "lastChecked": "2026-12-01"
+    }
+  },
+  {
+    "name": "Acord: Guitar Tuner & Metronome",
+    "appStoreId": "6817105087",
+    "appStoreUrl": "https://apps.apple.com/us/app/guitar-tuner-metronome-acord/id6817105087?uo=4",
+    "developer": "Glory Mae Dagapioso",
     "category": "Music",
     "price": "Free",
     "hasIAP": true,
-    "iapVerifiedDate": "2026-11-30",
+    "iapVerifiedDate": "2026-12-01",
     "adsFree": true,
     "adsCheckMethod": "listing+description",
-    "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a3/c1/92/a3c192ac-a7ca-a28f-f0cf-34fa54d9efaf/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
-    "oneLine": "Your own music, offline — import DRM-free audio, lyrics, EQ and playlists, no account, no ads.",
+    "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/46/e3/de/46e3de50-5d39-e2bb-cc8d-61b7e17cd9b5/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
+    "oneLine": "Precise tuner and metronome for 32 instruments, alternate tunings and strobe mode — no account, no ads.",
     "deal": {
-      "dateFound": "2026-11-30",
-      "offer": "FREE OneMusic Pro Lifetime (Black Friday, Nov 27-30): the Pro Lifetime IAP shows $0.00 on the live App Store listing — import your own DRM-free music, play offline with lyrics, EQ, playlists and CarPlay, no account, no ads, collects no data. 5.0 stars (1 rating).",
-      "expiry": "Nov 30, 2026 (Black Friday window Nov 27-30 - last day)",
-      "source": "https://press.oneapps.studio/black-friday-2026/",
-      "wasPrice": null,
+      "dateFound": "2026-12-01",
+      "offer": "FREE Acord Lifetime (normally $29.99): grab a free AppHunt offer code — 14,344 of 15,000 codes left, redeem by Mar 1, 2027. Precise tuner and metronome for 32 instruments with alternate tunings and strobe mode, no account, no ads. 4.7 stars (15 ratings). Sign in free on AppHunt to reveal the code, then redeem in the App Store.",
+      "expiry": "Mar 1, 2027 (redeem AppHunt code by this date)",
+      "source": "https://apphunt.app/app/acord-premium",
+      "wasPrice": "$29.99",
       "dealKind": "free-unlock",
       "firstTimeFree": false,
-      "lastChecked": "2026-11-30"
+      "lastChecked": "2026-12-01"
     }
   },
   {
-    "name": "OneOpen: File Viewer",
-    "appStoreId": "6792251542",
-    "appStoreUrl": "https://apps.apple.com/us/app/oneopen-file-viewer/id6792251542?uo=4",
-    "developer": "Freedom Dimension (shenzhen) Technology Co., Ltd",
-    "category": "Productivity",
+    "name": "Nocala: Bedtime & Sleep Coach",
+    "appStoreId": "6804729183",
+    "appStoreUrl": "https://apps.apple.com/app/id6804729183?uo=4",
+    "developer": "Michal Surynt",
+    "category": "Health & Fitness",
     "price": "Free",
     "hasIAP": true,
-    "iapVerifiedDate": "2026-11-30",
+    "iapVerifiedDate": "2026-12-01",
     "adsFree": true,
     "adsCheckMethod": "listing+description",
-    "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b9/22/8f/b9228fef-ffbb-9a3a-6b56-6f57663de8dc/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
-    "oneLine": "Open anything — documents, CAD drawings, 3D models and archives, all offline, no account, no ads.",
+    "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/81/de/d2/81ded28e-780f-ae3f-6092-04d47f7fde9c/AppIcon-0-0-1x_U007epad-0-11-0-P3-85-220.png/100x100bb.jpg",
+    "oneLine": "Plan your whole evening back from your wake-up time — caffeine cutoff, dinner, lights and screens, gentle reminders.",
     "deal": {
-      "dateFound": "2026-11-30",
-      "offer": "FREE Advanced Access Lifetime (Black Friday, Nov 27-30): the Advanced Access Lifetime IAP shows $0.00 on the live App Store listing — open documents, CAD drawings, 3D models and archives (ZIP/7Z/RAR), no account, no ads, collects no data. No ratings yet - brand-new, but the $0.00 price is confirmed on the listing itself.",
-      "expiry": "Nov 30, 2026 (Black Friday window Nov 27-30 - last day)",
-      "source": "https://press.oneapps.studio/black-friday-2026/",
-      "wasPrice": null,
+      "dateFound": "2026-12-01",
+      "offer": "FREE Nocala One-Time Purchase (normally $39.99): redeem public App Store offer code NOCALAFREE — free with code until Dec 6 (post body says Dec 31). Plans your whole evening back from your wake-up time — caffeine cutoff, dinner, lights and screens, with gentle reminders. Works offline, no account. 5.0 stars (1 rating).",
+      "expiry": "Dec 6, 2026 (post title; body says Dec 31, 2026 — verify before grabbing)",
+      "source": "https://www.reddit.com/r/ooapps/comments/1y8okqq/ios_nocala_bedtime_sleep_coach_onetime_purchase/",
+      "wasPrice": "$39.99",
       "dealKind": "free-unlock",
       "firstTimeFree": false,
-      "lastChecked": "2026-11-30"
+      "lastChecked": "2026-12-01"
     }
   },
   {
-    "name": "OneTune: Instrument Tuner",
-    "appStoreId": "6789659103",
-    "appStoreUrl": "https://apps.apple.com/us/app/onetune-instrument-tuner/id6789659103?uo=4",
-    "developer": "Freedom Dimension (shenzhen) Technology Co., Ltd",
-    "category": "Music",
+    "name": "Coo: Baby Tracker",
+    "appStoreId": "6821381347",
+    "appStoreUrl": "https://apps.apple.com/app/id6821381347?uo=4",
+    "developer": "HENG YUE",
+    "category": "Medical",
     "price": "Free",
     "hasIAP": true,
-    "iapVerifiedDate": "2026-11-30",
+    "iapVerifiedDate": "2026-12-01",
     "adsFree": true,
     "adsCheckMethod": "listing+description",
-    "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/45/87/e6/4587e626-a9a2-bafd-4f09-7af5517b7811/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
-    "oneLine": "Offline tuner, metronome and score library — 49 instrument presets, widgets, no account, no ads.",
+    "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/25/57/50/2557505b-b5dd-dc08-f214-62eec0d35436/AppIcon-0-0-1x_U007ephone-0-0-0-1-0-85-220.png/100x100bb.jpg",
+    "oneLine": "Baby tracker for feeds, sleep and diapers that works by events, not stopwatches — one-tap logging, no account, no ads.",
     "deal": {
-      "dateFound": "2026-11-30",
-      "offer": "FREE OneTune Pro Lifetime (Black Friday, Nov 27-30): the Pro Lifetime IAP shows $0.00 on the live App Store listing — offline tuner with 49 instrument presets, metronome, score annotation and widgets, no account, no ads, collects no data. No ratings yet - brand-new, but the $0.00 price is confirmed on the listing itself.",
-      "expiry": "Nov 30, 2026 (Black Friday window Nov 27-30 - last day)",
-      "source": "https://press.oneapps.studio/black-friday-2026/",
-      "wasPrice": null,
+      "dateFound": "2026-12-01",
+      "offer": "FREE Coo+ Lifetime (normally $39.99 on the US listing): 1,000 lifetime codes — get one from the claim page and redeem in the App Store or in the app. Baby tracker for feeds, sleep and diapers that works by events, not stopwatches — one-tap logging, widgets, Apple Watch, no account, no ads. No ratings yet — brand-new, but the claim page is live.",
+      "expiry": "unknown (1,000 lifetime codes — verify before grabbing)",
+      "source": "https://www.reddit.com/r/ooapps/comments/1y9t7dy/ios_coo_effortless_baby_tracker_coo_plus_lifetime/",
+      "wasPrice": "$39.99",
       "dealKind": "free-unlock",
       "firstTimeFree": false,
-      "lastChecked": "2026-11-30"
+      "lastChecked": "2026-12-01"
     }
   },
   {
-    "name": "Inky Habits: Daily Tracker",
-    "appStoreId": "6788409678",
-    "appStoreUrl": "https://apps.apple.com/us/app/inky-habits-daily-tracker/id6788409678?uo=4",
-    "developer": "Freedom Dimension (shenzhen) Technology Co., Ltd",
-    "category": "Productivity",
+    "name": "Counting Sheep: Brain Training",
+    "appStoreId": "6813877492",
+    "appStoreUrl": "https://apps.apple.com/us/app/counting-sheep-brain-training/id6813877492?uo=4",
+    "developer": "CANVAS OF WARMTH ENTERPRISE",
+    "category": "Casual",
     "price": "Free",
-    "hasIAP": true,
-    "iapVerifiedDate": "2026-11-30",
+    "hasIAP": false,
+    "iapVerifiedDate": "2026-12-01",
     "adsFree": true,
     "adsCheckMethod": "listing+description",
-    "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/97/10/44/9710444e-1e98-0e7f-875f-376670e9a543/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
-    "oneLine": "Habit tracking with a little ink drop that stamps your day — no account, no ads, no streak guilt.",
+    "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f5/b5/9b/f5b59b87-67b9-7f8f-1242-b78cefdd7a9a/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
+    "oneLine": "Train your brain by counting sheep — six levels of pen, signpost, truck and cottage counting puzzles, no ads, no data collected.",
     "deal": {
-      "dateFound": "2026-11-30",
-      "offer": "FREE Inky Habits Pro Lifetime (Black Friday, Nov 27-30): the Pro Lifetime IAP shows $0.00 on the live App Store listing — unlimited habits and all stats are free; Pro adds extra Inky looks and alternate app icons. No account, no ads, widgets and Apple Watch. 5.0 stars (1 rating).",
-      "expiry": "Nov 30, 2026 (Black Friday window Nov 27-30 - last day)",
-      "source": "https://press.oneapps.studio/black-friday-2026/",
-      "wasPrice": null,
-      "dealKind": "free-unlock",
+      "dateFound": "2026-12-01",
+      "offer": "Full game FREE (was $1.99): train your brain by counting sheep across six levels — pens, signposts, trucks, coloured coats and cottages, about an hour to finish. No ads, no subscriptions, collects no data. No ratings yet — brand-new, but the free price is confirmed on the live listing.",
+      "expiry": "unknown (gone-free price drop — verify before grabbing)",
+      "source": "@freegames",
+      "wasPrice": "$1.99",
+      "dealKind": "gone-free",
       "firstTimeFree": false,
-      "lastChecked": "2026-11-30"
-    }
-  },
-  {
-    "name": "OneFocus: Deep Work",
-    "appStoreId": "6790143964",
-    "appStoreUrl": "https://apps.apple.com/us/app/onefocus-deep-work/id6790143964?uo=4",
-    "developer": "Freedom Dimension (shenzhen) Technology Co., Ltd",
-    "category": "Productivity",
-    "price": "Free",
-    "hasIAP": true,
-    "iapVerifiedDate": "2026-11-30",
-    "adsFree": true,
-    "adsCheckMethod": "listing+description",
-    "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f6/9d/de/f69dde07-3545-b8fc-879c-1602f325b861/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
-    "oneLine": "Focus timer with real app and website blocking — local sounds, private sync, no account, no ads.",
-    "deal": {
-      "dateFound": "2026-11-30",
-      "offer": "FREE OneFocus Pro Lifetime (normally $9.99, Black Friday Nov 27-30): the Pro Lifetime IAP shows $0.00 on the live App Store listing — focus timer with Screen Time app and website blocking, local sounds, private iCloud sync, no account, no ads, collects no data. No ratings yet - brand-new, but the $0.00 price is confirmed on the listing itself.",
-      "expiry": "Nov 30, 2026 (Black Friday window Nov 27-30 - last day)",
-      "source": "https://press.oneapps.studio/black-friday-2026/",
-      "wasPrice": "$9.99",
-      "dealKind": "free-unlock",
-      "firstTimeFree": false,
-      "lastChecked": "2026-11-30"
+      "lastChecked": "2026-12-01"
     }
   },
   {
@@ -188,7 +212,7 @@
       "wasPrice": "$12.00",
       "dealKind": "free-unlock",
       "firstTimeFree": false,
-      "lastChecked": "2026-11-30"
+      "lastChecked": "2026-12-01"
     }
   },
   {
@@ -212,7 +236,7 @@
       "wasPrice": "$5.99",
       "dealKind": "free-unlock",
       "firstTimeFree": false,
-      "lastChecked": "2026-11-29"
+      "lastChecked": "2026-12-01"
     }
   },
   {
@@ -236,7 +260,7 @@
       "wasPrice": "$39.99",
       "dealKind": "free-unlock",
       "firstTimeFree": false,
-      "lastChecked": "2026-11-29"
+      "lastChecked": "2026-12-01"
     }
   },
   {
@@ -312,78 +336,6 @@
     }
   },
   {
-    "name": "OneScan: PDF & ID Scanner App",
-    "appStoreId": "6788495535",
-    "appStoreUrl": "https://apps.apple.com/app/id6788495535",
-    "developer": "Freedom Dimension (shenzhen) Technology Co., Ltd",
-    "category": "Productivity",
-    "price": "Free",
-    "hasIAP": true,
-    "iapVerifiedDate": "2026-11-28",
-    "adsFree": true,
-    "adsCheckMethod": "listing+description",
-    "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b9/22/8f/b9228fef-ffbb-9a3a-6b56-6f57663de8dc/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
-    "oneLine": "Scan documents, IDs and cards into searchable PDFs — on-device OCR, no account, no ads, no uploads.",
-    "deal": {
-      "dateFound": "2026-11-28",
-      "offer": "FREE Pro Lifetime (Black Friday, Nov 27–30): the listing shows Pro Lifetime at $0.00 — download, open the upgrade screen, choose Lifetime and confirm $0. On-device OCR, card wallet, PDF merge, signatures and Face ID lock. 5.0 stars (3 ratings).",
-      "expiry": "Nov 30, 2026 (Black Friday window Nov 27–30)",
-      "source": "https://press.oneapps.studio/black-friday-2026/",
-      "wasPrice": null,
-      "dealKind": "free-unlock",
-      "firstTimeFree": false,
-      "lastChecked": "2026-11-30"
-    }
-  },
-  {
-    "name": "OneVoice: Offline Recorder",
-    "appStoreId": "6789639056",
-    "appStoreUrl": "https://apps.apple.com/app/id6789639056",
-    "developer": "Freedom Dimension (shenzhen) Technology Co., Ltd",
-    "category": "Productivity",
-    "price": "Free",
-    "hasIAP": true,
-    "iapVerifiedDate": "2026-11-28",
-    "adsFree": true,
-    "adsCheckMethod": "listing",
-    "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/8a/13/f9/8a13f9a5-97ae-e4a9-4b95-7f8d0ec6462b/AppIcon-0-0-1x_U007emarketing-0-8-0-sRGB-85-220.png/100x100bb.jpg",
-    "oneLine": "Private voice recorder with on-device transcription — meetings, lectures and ideas, searchable transcripts, no account, no server.",
-    "deal": {
-      "dateFound": "2026-11-28",
-      "offer": "FREE Lifetime Membership (Black Friday, Nov 27–30): the listing shows OneVoice Pro at $0.00 — download, open the upgrade screen, choose Lifetime and confirm $0. On-device transcription, Apple Watch recording, transcript search, TXT/SRT export. No ratings yet — brand-new, but the $0.00 price is on the listing itself.",
-      "expiry": "Nov 30, 2026 (Black Friday window Nov 27–30)",
-      "source": "https://press.oneapps.studio/black-friday-2026/",
-      "wasPrice": null,
-      "dealKind": "free-unlock",
-      "firstTimeFree": false,
-      "lastChecked": "2026-11-30"
-    }
-  },
-  {
-    "name": "Abvy: BAC Calculator & Tracker",
-    "appStoreId": "6822179029",
-    "appStoreUrl": "https://apps.apple.com/us/app/abvy-bac-calculator-tracker/id6822179029?uo=4",
-    "developer": "ANTONIN WINGENDER",
-    "category": "Health & Fitness",
-    "price": "Free",
-    "hasIAP": true,
-    "iapVerifiedDate": "2026-11-27",
-    "adsFree": true,
-    "adsCheckMethod": "listing+description",
-    "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/94/d7/43/94d74300-dfd0-4a44-7e71-f44062d2e3f9/Abvy-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.jpg",
-    "oneLine": "Drink tracker that estimates your BAC and when you'll be sober — live sessions, limits, widgets and Apple Watch.",
-    "deal": {
-      "dateFound": "2026-11-27",
-      "offer": "FREE Abvy Plus Lifetime (normally $29.99): the Lifetime IAP shows $0.00 on the live App Store listing — download, go to Settings → Abvy Plus → Lifetime for $0.00. Log drinks, see your estimated BAC and sober time, set a personal limit. No account, no ads. 18+ only. No ratings yet — brand-new app, updated today, but the $0.00 price is confirmed on the listing itself.",
-      "expiry": "unknown (was 48h from Nov 27 - Lifetime still $0.00 on the live listing Nov 30, verify before grabbing)",
-      "source": "https://www.reddit.com/r/AppGiveaway/comments/1y6vm38/ios_2999_free_lifetime_abvy_track_your_drinks_and/",
-      "wasPrice": "$29.99",
-      "dealKind": "free-unlock",
-      "firstTimeFree": false,
-      "lastChecked": "2026-11-30"
-    }
-  },
-  {
     "name": "YouPlay: AdBlock Video Browser",
     "appStoreId": "6751497996",
     "appStoreUrl": "https://apps.apple.com/us/app/youplay-adblock-video-browser/id6751497996?uo=4",
@@ -428,31 +380,7 @@
       "wasPrice": "$29.99",
       "dealKind": "free-unlock",
       "firstTimeFree": false,
-      "lastChecked": "2026-11-30"
-    }
-  },
-  {
-    "name": "MicroRockets",
-    "appStoreId": "6832079385",
-    "appStoreUrl": "https://apps.apple.com/us/app/microrockets/id6832079385?uo=4",
-    "developer": "SCOTT DANNA MARPLE",
-    "category": "Games",
-    "price": "Free",
-    "hasIAP": false,
-    "iapVerifiedDate": "2026-11-27",
-    "adsFree": true,
-    "adsCheckMethod": "listing+description",
-    "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/eb/04/c0/eb04c08c-aa62-93a5-4e78-d5309db4f66d/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
-    "oneLine": "Run a tiny rocket company in pixel art — take jobs, launch on a real clock, grow from a dirt pad to a fleet.",
-    "deal": {
-      "dateFound": "2026-11-27",
-      "offer": "Full game FREE (was $2.99): run a tiny rocket company — take jobs, load cargo, launch on a real clock. 13 rockets, 12 long-haul ships, no ads, no in-app purchases, no data collected. 5.0 stars (4 ratings).",
-      "expiry": "Monday night, Nov 30, 2026 (free this weekend)",
-      "source": "https://www.reddit.com/r/AppGiveaway/comments/1y6rwdk/ios_microrockets_299_free_run_a_tiny_rocket/",
-      "wasPrice": "$2.99",
-      "dealKind": "gone-free",
-      "firstTimeFree": true,
-      "lastChecked": "2026-11-30"
+      "lastChecked": "2026-12-01"
     }
   },
   {
@@ -476,7 +404,7 @@
       "wasPrice": "$19.99",
       "dealKind": "free-unlock",
       "firstTimeFree": false,
-      "lastChecked": "2026-11-30"
+      "lastChecked": "2026-12-01"
     }
   },
   {
@@ -500,7 +428,7 @@
       "wasPrice": "$24.99",
       "dealKind": "free-unlock",
       "firstTimeFree": false,
-      "lastChecked": "2026-11-30"
+      "lastChecked": "2026-12-01"
     }
   },
   {
@@ -1901,12 +1829,12 @@
     "deal": {
       "dateFound": "2026-10-23",
       "offer": "Lifetime Pro FREE (normally US$29.99): the live App Store listing shows 'Three Routes Pro Lifetime $0.00' — grab the lifetime IAP from the in-app paywall while it's priced at zero. Unlocks unlimited route searches and all Pro features.",
-      "expiry": "2026-11-30 (dev post Nov 15, 2026: Lifetime Pro free until Nov 30)",
+      "expiry": "extended past Nov 30 (Pro Lifetime still $0.00 on live listing Dec 1 — verify before grabbing)",
       "source": "@freegames",
       "wasPrice": "US$29.99",
       "dealKind": "free-unlock",
       "firstTimeFree": false,
-      "lastChecked": "2026-11-29"
+      "lastChecked": "2026-12-01"
     }
   },
   {
@@ -2068,29 +1996,6 @@
       "wasPrice": "$2.99",
       "dealKind": "gone-free",
       "firstTimeFree": true
-    }
-  },
-  {
-    "name": "Horizon: Calendar Highlights",
-    "appStoreId": "6761135453",
-    "appStoreUrl": "https://apps.apple.com/us/app/horizon-calendar-highlights/id6761135453",
-    "developer": "Steve Villardi",
-    "category": "Productivity",
-    "price": "Free",
-    "hasIAP": false,
-    "iapVerifiedDate": "2026-10-28",
-    "adsCheckMethod": "listing",
-    "adsFree": true,
-    "oneLine": "Sorts your Apple Calendar into categories, with briefings, countdowns, free time and widgets. No account, no ads, all on-device.",
-    "deal": {
-      "dateFound": "2026-10-28",
-      "offer": "Full app FREE (was $2.99): the live listing says 'now free for you through November 30' — calendar categories, briefings, countdowns, free-time finder and widgets.",
-      "expiry": "2026-11-30 (listing: free through November 30)",
-      "source": "@freegames",
-      "wasPrice": "$2.99",
-      "dealKind": "gone-free",
-      "firstTimeFree": true,
-      "lastChecked": "2026-11-29"
     }
   },
   {
@@ -2985,31 +2890,6 @@
     }
   },
   {
-    "name": "Anima Camera",
-    "appStoreId": "6751657083",
-    "appStoreUrl": "https://apps.apple.com/us/app/anima-camera/id6751657083",
-    "developer": "Logan Voss",
-    "category": "Photo & Video",
-    "price": "Free",
-    "hasIAP": false,
-    "iapVerifiedDate": "2026-11-07",
-    "adsTier": null,
-    "adsFree": true,
-    "adsCheckMethod": "listing",
-    "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/cd/f2/cb/cdf2cb43-6b2a-ad00-713c-0847681fb844/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
-    "oneLine": "48MP flash photography with 12 filters, DNG RAW and tap-to-focus — free until December 1st. Requires iOS 26; some features need an iPhone Pro.",
-    "deal": {
-      "dateFound": "2026-11-07",
-      "offer": "Full app FREE (was $4.99): 48MP flash photography with 12 filters, DNG RAW, JPEG and HEIF HDR, volume-button and AirPods shutter. Listing says free until December 1st. Requires iOS 26; some features are iPhone Pro-only.",
-      "expiry": "free until December 1, 2026 (stated on the listing — verify before grabbing)",
-      "source": "https://360-reader.com/paid-iphone-apps-gone-free/",
-      "wasPrice": "$4.99",
-      "dealKind": "gone-free",
-      "firstTimeFree": true,
-      "lastChecked": "2026-11-19"
-    }
-  },
-  {
     "name": "Check It Again",
     "appStoreId": "6760605393",
     "appStoreUrl": "https://apps.apple.com/us/app/check-it-again/id6760605393",
@@ -3645,7 +3525,7 @@
       "wasPrice": "$79.99",
       "dealKind": "free-unlock",
       "firstTimeFree": false,
-      "lastChecked": "2026-11-30"
+      "lastChecked": "2026-12-01"
     }
   },
   {
@@ -3693,7 +3573,7 @@
       "wasPrice": "$24.99",
       "dealKind": "free-unlock",
       "firstTimeFree": false,
-      "lastChecked": "2026-11-28"
+      "lastChecked": "2026-12-01"
     }
   },
   {
