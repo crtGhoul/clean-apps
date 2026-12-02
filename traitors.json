@@ -209,5 +209,13 @@
     "oldVersion": "2.0.2",
     "newVersion": "2.0.2",
     "whatChanged": "ad-traitor signal: 9 recent reviews complain about ads (tier=none); e.g. 'Good: Very simple, works well and is perfect for just making to do lists. Plus it’s free. Would recommend!'"
+  },
+  {
+    "name": "The Reading Room – RSS Reader",
+    "appStoreId": "6828213191",
+    "dateFlagged": "2026-12-02",
+    "oldVersion": "1.2.9",
+    "newVersion": "1.4.0",
+    "whatChanged": "added In-App Purchases label"
   }
 ]
