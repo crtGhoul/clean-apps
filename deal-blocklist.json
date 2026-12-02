@@ -273,5 +273,85 @@
     "name": "Anima Camera",
     "reason": "expired: price back to $4.99 on live US listing (was Free until Dec 1; verified 2026-12-01)",
     "dateBlocked": "2026-12-01"
+  },
+  {
+    "name": "Eco inc. Save the Earth",
+    "reason": "expired: price back to $0.29 on live US listing (was Free; verified 2026-12-02)",
+    "dateBlocked": "2026-12-02"
+  },
+  {
+    "name": "Religion Inc. God Simulator",
+    "reason": "expired: price back to $0.29 on live US listing (was Free; verified 2026-12-02)",
+    "dateBlocked": "2026-12-02"
+  },
+  {
+    "name": "8bitWar: Netherworld",
+    "reason": "expired: price back to $2.99 on live US listing (was Free; verified 2026-12-02)",
+    "dateBlocked": "2026-12-02"
+  },
+  {
+    "name": "Waky Alarm - Start proud today",
+    "reason": "expired: app delisted from the US App Store — no live listing data Dec 2 (verified 2026-12-02)",
+    "dateBlocked": "2026-12-02"
+  },
+  {
+    "name": "Kanji Finder: Flashcards",
+    "reason": "expired: price back to $1.99 on live US listing (was Free; verified 2026-12-02)",
+    "dateBlocked": "2026-12-02"
+  },
+  {
+    "name": "GoFTP Server",
+    "reason": "expired: price back to $3.99 on live US listing (was Free; verified 2026-12-02)",
+    "dateBlocked": "2026-12-02"
+  },
+  {
+    "name": "Warships TPG",
+    "reason": "expired: price back to $2.99 on live US listing (was Free; verified 2026-12-02)",
+    "dateBlocked": "2026-12-02"
+  },
+  {
+    "name": "Arduino Bluetooth Pro",
+    "reason": "expired: price back to $2.99 on live US listing (was Free; verified 2026-12-02)",
+    "dateBlocked": "2026-12-02"
+  },
+  {
+    "name": "Towaga: Among Shadows",
+    "reason": "expired: app delisted from the US App Store — no live listing data Dec 2 (verified 2026-12-02)",
+    "dateBlocked": "2026-12-02"
+  },
+  {
+    "name": "Magic 8 Ball: Talking Oracle",
+    "reason": "expired: price back to $4.99 on live US listing (was Free; verified 2026-12-02)",
+    "dateBlocked": "2026-12-02"
+  },
+  {
+    "name": "Soccer Time Track: Workout Log",
+    "reason": "expired: price back to $4.99 on live US listing (was Free; verified 2026-12-02)",
+    "dateBlocked": "2026-12-02"
+  },
+  {
+    "name": "Neo Monsters",
+    "reason": "expired: price back to $0.99 on live US listing (was Free; verified 2026-12-02)",
+    "dateBlocked": "2026-12-02"
+  },
+  {
+    "name": "Rogue Hearts",
+    "reason": "expired: price back to $0.99 on live US listing (was Free; verified 2026-12-02)",
+    "dateBlocked": "2026-12-02"
+  },
+  {
+    "name": "The Mutiny",
+    "reason": "expired: price back to $0.99 on live US listing (was Free; verified 2026-12-02)",
+    "dateBlocked": "2026-12-02"
+  },
+  {
+    "name": "Oasis: Sleep & Nature Sounds",
+    "reason": "expired: free Lifetime (Oasis Infinite) ended Dec 1 — Premium back to $24.99 on live US listing, no $0.00 lifetime IAP (verified 2026-12-02)",
+    "dateBlocked": "2026-12-02"
+  },
+  {
+    "name": "GALAXIA: Arcade Game",
+    "reason": "expired: price back to $1.99 on live US listing (was Free; verified 2026-12-02)",
+    "dateBlocked": "2026-12-02"
   }
 ]
