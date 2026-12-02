@@ -88,5 +88,15 @@
     "knockoffSeller": "TouchTap",
     "whyFlagged": "free download with weekly-subscription IAP trap",
     "dateFlagged": "2026-11-18"
+  },
+  {
+    "name": "Ai scanner for chatGPT",
+    "appStoreId": "1669907517",
+    "appStoreUrl": "https://apps.apple.com/us/app/id1669907517",
+    "impersonates": "ChatGPT",
+    "officialDeveloper": "OpenAI",
+    "knockoffSeller": "Youssef Zaghloul",
+    "whyFlagged": "free download with weekly-subscription IAP trap",
+    "dateFlagged": "2026-12-02"
   }
 ]
