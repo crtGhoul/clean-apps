@@ -1,5 +1,149 @@
 [
   {
+    "name": "GrowSpot: Plant Care & Light",
+    "appStoreId": "6780212433",
+    "appStoreUrl": "https://apps.apple.com/app/id6780212433?uo=4",
+    "developer": "RENXIONG LIN",
+    "category": "Lifestyle",
+    "price": "Free",
+    "hasIAP": true,
+    "iapVerifiedDate": "2026-12-02",
+    "adsFree": true,
+    "adsCheckMethod": "listing+description",
+    "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/73/b1/40/73b1402f-5349-4b1b-cf16-d02d5887814d/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.jpg",
+    "oneLine": "GrowSpot is a plant care app that tells you whether a plant can thrive in the exact spot you have in mind — and it tells you honestly.",
+    "deal": {
+      "dateFound": "2026-12-02",
+      "offer": "FREE Lifetime Plus (normally $59.99): get the code at growspotapp.com/lifetime and redeem it in the App Store — code expires 08:00 UTC Dec 22, 2026, while codes last (433 of 500 claimed). Tells you whether a plant can thrive in the exact spot you have in mind. 4.0 stars (2 ratings). Free tier limited to 2 plants; requires sign-in.",
+      "expiry": "Dec 22, 2026, 08:00 UTC (or while codes last)",
+      "source": "https://growspotapp.com/lifetime/",
+      "wasPrice": "$59.99",
+      "dealKind": "free-unlock",
+      "firstTimeFree": false,
+      "lastChecked": "2026-12-02"
+    }
+  },
+  {
+    "name": "PlanNplate : Meal Planner",
+    "appStoreId": "6757459949",
+    "appStoreUrl": "https://apps.apple.com/app/id6757459949?uo=4",
+    "developer": "Hey Living Club Pty Ltd",
+    "category": "Food & Drink",
+    "price": "Free",
+    "hasIAP": true,
+    "iapVerifiedDate": "2026-12-02",
+    "adsFree": true,
+    "adsCheckMethod": "listing+description",
+    "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b2/fa/fa/b2fafa16-b598-c989-ab91-dc3eaadd9613/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
+    "oneLine": "PlanNPlate is the all-in-one meal planning app that helps you organise meals, create shopping lists, save recipes, and reduce food waste.",
+    "deal": {
+      "dateFound": "2026-12-02",
+      "offer": "FREE Lifetime Premium (normally $29.99): enter code CYBERMONDAY during onboarding or in Profile → Paywall → “Have a code?” — Cyber Monday offer ends Dec 7, 2026, limited coupons. All-in-one meal planner: meals, shopping lists, recipes, less food waste. No US ratings yet — US availability of the code unconfirmed, verify before grabbing.",
+      "expiry": "Dec 7, 2026 (limited coupons)",
+      "source": "https://www.ozbargain.com.au/node/987010",
+      "wasPrice": "$29.99",
+      "dealKind": "free-unlock",
+      "firstTimeFree": false,
+      "lastChecked": "2026-12-02"
+    }
+  },
+  {
+    "name": "Stickle: Sticker Vlog Maker",
+    "appStoreId": "6819580668",
+    "appStoreUrl": "https://apps.apple.com/app/id6819580668?uo=4",
+    "developer": "YUMI KANG",
+    "category": "Photo & Video",
+    "price": "Free",
+    "hasIAP": true,
+    "iapVerifiedDate": "2026-12-02",
+    "adsFree": true,
+    "adsCheckMethod": "listing+description",
+    "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/32/14/ac/3214acbf-11c9-d206-52b4-168a40000ce7/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
+    "oneLine": "Stickle lets you pick photos and clips, add stickers and a few words, and turn them into one vertical video with a single tap.",
+    "deal": {
+      "dateFound": "2026-12-02",
+      "offer": "FREE Lifetime unlock (normally $9.99): grab a free promo code on promies — fresh batch, 0 of 400 claimed. Turn photos and clips into a vertical sticker vlog with one tap. No ratings yet — brand-new. No server, no account, developer collects no data.",
+      "expiry": "unknown (fresh code batch — verify before grabbing)",
+      "source": "https://www.promies.net/promotions?platform=ios",
+      "wasPrice": "$9.99",
+      "dealKind": "free-unlock",
+      "firstTimeFree": false,
+      "lastChecked": "2026-12-02"
+    }
+  },
+  {
+    "name": "Sudoku Book: Hints Explained",
+    "appStoreId": "6834975279",
+    "appStoreUrl": "https://apps.apple.com/app/id6834975279?uo=4",
+    "developer": "炜彬 范",
+    "category": "Games",
+    "price": "Free",
+    "hasIAP": true,
+    "iapVerifiedDate": "2026-12-02",
+    "adsFree": true,
+    "adsCheckMethod": "listing+description",
+    "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/de/bf/4a/debf4a83-56bb-3d03-2308-315bf22c3bb6/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
+    "oneLine": "Sudoku Book is a digital puzzle book with 40,000 puzzles, from Beginner to Expert. Pick a puzzle and solve at your own pace.",
+    "deal": {
+      "dateFound": "2026-12-02",
+      "offer": "FREE Sudoku Pro lifetime (normally $3.99): grab a free promo code on promies — fresh batch, 0 of 500 claimed. 40,000 puzzles with step-by-step hints that explain why the next move works. Fully offline, no ads or subscriptions. 5.0 stars (1 rating).",
+      "expiry": "unknown (fresh code batch — verify before grabbing)",
+      "source": "https://www.promies.net/promotions?platform=ios",
+      "wasPrice": "$3.99",
+      "dealKind": "free-unlock",
+      "firstTimeFree": false,
+      "lastChecked": "2026-12-02"
+    }
+  },
+  {
+    "name": "Corto: Geography Map Game",
+    "appStoreId": "6786200231",
+    "appStoreUrl": "https://apps.apple.com/app/id6786200231?uo=4",
+    "developer": "Xander van Baarsen",
+    "category": "Games",
+    "price": "Free",
+    "hasIAP": true,
+    "iapVerifiedDate": "2026-12-02",
+    "adsFree": true,
+    "adsCheckMethod": "listing+description",
+    "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/51/fe/e0/51fee0a2-77c3-0175-96c5-bc88af0f123a/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
+    "oneLine": "Corto puts your geography knowledge on the clock.",
+    "deal": {
+      "dateFound": "2026-12-02",
+      "offer": "FREE Unlock All Quizzes for life (normally $5.99): grab a free promo code on promies — 368 of 1,000 claimed. All 177 geography quizzes, no subscriptions, no ads. Needs iOS 26.4 or later. 3.0 stars (2 ratings).",
+      "expiry": "unknown (code batch — verify before grabbing)",
+      "source": "https://www.promies.net/promotions?platform=ios",
+      "wasPrice": "$5.99",
+      "dealKind": "free-unlock",
+      "firstTimeFree": false,
+      "lastChecked": "2026-12-02"
+    }
+  },
+  {
+    "name": "AquaKeeper — Fish Tank Tracker",
+    "appStoreId": "6773038204",
+    "appStoreUrl": "https://apps.apple.com/us/app/aquakeeper-fish-tank-tracker/id6773038204?uo=4",
+    "developer": "Trang Le",
+    "category": "Utilities",
+    "price": "Free",
+    "hasIAP": true,
+    "iapVerifiedDate": "2026-12-01",
+    "adsFree": true,
+    "adsCheckMethod": "listing+description",
+    "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b0/fd/92/b0fd9287-5439-dd1a-e98a-26ad3bf39cbe/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.jpg",
+    "oneLine": "Scan API, Red Sea or Salifert test kits with your camera — tank health scores, water-test charts and maintenance reminders.",
+    "deal": {
+      "dateFound": "2026-12-01",
+      "offer": "FREE AquaKeeper Lifetime (normally $12.99): scan API, Red Sea or Salifert liquid test kits with your camera — tank health scores, water-test charts and maintenance reminders. Brand-new, no ratings yet, but the free price is confirmed on the live listing.",
+      "expiry": "unknown (lifetime promo — verify before grabbing)",
+      "source": "@freegames",
+      "wasPrice": "$12.99",
+      "dealKind": "free-unlock",
+      "firstTimeFree": false,
+      "lastChecked": "2026-12-02"
+    }
+  },
+  {
     "name": "FOOD IQ: AI Calorie Tracker",
     "appStoreId": "6751585624",
     "appStoreUrl": "https://apps.apple.com/us/app/ai-calorie-tracker-food-iq/id6751585624?uo=4",
@@ -20,7 +164,7 @@
       "wasPrice": "$24.99",
       "dealKind": "free-unlock",
       "firstTimeFree": false,
-      "lastChecked": "2026-12-01"
+      "lastChecked": "2026-12-02"
     }
   },
   {
@@ -44,7 +188,7 @@
       "wasPrice": "$14.99",
       "dealKind": "free-unlock",
       "firstTimeFree": false,
-      "lastChecked": "2026-12-01"
+      "lastChecked": "2026-12-02"
     }
   },
   {
@@ -68,7 +212,7 @@
       "wasPrice": "$29.99",
       "dealKind": "free-unlock",
       "firstTimeFree": false,
-      "lastChecked": "2026-12-01"
+      "lastChecked": "2026-12-02"
     }
   },
   {
@@ -92,7 +236,7 @@
       "wasPrice": "$39.99",
       "dealKind": "free-unlock",
       "firstTimeFree": false,
-      "lastChecked": "2026-12-01"
+      "lastChecked": "2026-12-02"
     }
   },
   {
@@ -116,7 +260,7 @@
       "wasPrice": "$39.99",
       "dealKind": "free-unlock",
       "firstTimeFree": false,
-      "lastChecked": "2026-12-01"
+      "lastChecked": "2026-12-02"
     }
   },
   {
@@ -140,7 +284,7 @@
       "wasPrice": "$1.99",
       "dealKind": "gone-free",
       "firstTimeFree": false,
-      "lastChecked": "2026-12-01"
+      "lastChecked": "2026-12-02"
     }
   },
   {
@@ -164,7 +308,7 @@
       "wasPrice": "$4.99",
       "dealKind": "free-unlock",
       "firstTimeFree": false,
-      "lastChecked": "2026-11-29"
+      "lastChecked": "2026-12-02"
     }
   },
   {
@@ -188,7 +332,7 @@
       "wasPrice": "$1.99",
       "dealKind": "gone-free",
       "firstTimeFree": true,
-      "lastChecked": "2026-11-29"
+      "lastChecked": "2026-12-02"
     }
   },
   {
@@ -212,7 +356,7 @@
       "wasPrice": "$12.00",
       "dealKind": "free-unlock",
       "firstTimeFree": false,
-      "lastChecked": "2026-12-01"
+      "lastChecked": "2026-12-02"
     }
   },
   {
@@ -236,7 +380,7 @@
       "wasPrice": "$5.99",
       "dealKind": "free-unlock",
       "firstTimeFree": false,
-      "lastChecked": "2026-12-01"
+      "lastChecked": "2026-12-02"
     }
   },
   {
@@ -260,7 +404,7 @@
       "wasPrice": "$39.99",
       "dealKind": "free-unlock",
       "firstTimeFree": false,
-      "lastChecked": "2026-12-01"
+      "lastChecked": "2026-12-02"
     }
   },
   {
@@ -284,7 +428,7 @@
       "wasPrice": "$12.90",
       "dealKind": "gone-free",
       "firstTimeFree": true,
-      "lastChecked": "2026-11-29"
+      "lastChecked": "2026-12-02"
     }
   },
   {
@@ -380,7 +524,7 @@
       "wasPrice": "$29.99",
       "dealKind": "free-unlock",
       "firstTimeFree": false,
-      "lastChecked": "2026-12-01"
+      "lastChecked": "2026-12-02"
     }
   },
   {
@@ -404,7 +548,7 @@
       "wasPrice": "$19.99",
       "dealKind": "free-unlock",
       "firstTimeFree": false,
-      "lastChecked": "2026-12-01"
+      "lastChecked": "2026-12-02"
     }
   },
   {
@@ -428,55 +572,7 @@
       "wasPrice": "$24.99",
       "dealKind": "free-unlock",
       "firstTimeFree": false,
-      "lastChecked": "2026-12-01"
-    }
-  },
-  {
-    "name": "Eco inc. Save the Earth",
-    "appStoreId": "1504760106",
-    "appStoreUrl": "https://apps.apple.com/us/app/eco-inc-save-the-earth/id1504760106?uo=4",
-    "developer": "GameFirst LLC",
-    "category": "Strategy",
-    "price": "Free",
-    "hasIAP": true,
-    "iapVerifiedDate": "2026-11-24",
-    "adsFree": true,
-    "adsCheckMethod": "listing+description",
-    "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4f/b4/a9/4fb4a924-6875-8b1e-fa59-f90a571750aa/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
-    "oneLine": "Strategy game about protecting a living planet — plastic pollution, food waste, alien invasion scenarios on a 3D Earth.",
-    "deal": {
-      "dateFound": "2026-11-24",
-      "offer": "Full game FREE (was paid): strategy game about protecting a living planet — take on plastic pollution, food waste, global cooling and alien invasion scenarios on a 3D Earth. 4.7 stars (1,845 ratings). Has in-app purchases — Full scenarios $4.99, Buy Premium $0.99. No ads.",
-      "expiry": "unknown (gone-free price drop — verify before grabbing)",
-      "source": "https://iappstores.com/",
-      "wasPrice": null,
-      "dealKind": "gone-free",
-      "firstTimeFree": true,
-      "lastChecked": "2026-11-24"
-    }
-  },
-  {
-    "name": "Religion Inc. God Simulator",
-    "appStoreId": "1484622401",
-    "appStoreUrl": "https://apps.apple.com/us/app/religion-inc-god-simulator/id1484622401?uo=4",
-    "developer": "GameFirst LLC",
-    "category": "Strategy",
-    "price": "Free",
-    "hasIAP": true,
-    "iapVerifiedDate": "2026-11-24",
-    "adsFree": true,
-    "adsCheckMethod": "listing+description",
-    "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/87/69/15/87691594-051a-b165-2e23-4e7e964b6608/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
-    "oneLine": "Found your own religion and guide it through history — create beliefs, perform miracles, watch civilizations develop.",
-    "deal": {
-      "dateFound": "2026-11-24",
-      "offer": "Full game FREE (was paid): found your own religion and guide it through history — create beliefs and traditions, perform miracles, watch civilizations develop. 4.6 stars (6,160 ratings). Has in-app purchases — expansions and archetypes from $0.99, 'All at once' $4.99. No ads mentioned.",
-      "expiry": "unknown (gone-free price drop — verify before grabbing)",
-      "source": "https://iappstores.com/",
-      "wasPrice": null,
-      "dealKind": "gone-free",
-      "firstTimeFree": true,
-      "lastChecked": "2026-11-24"
+      "lastChecked": "2026-12-02"
     }
   },
   {
@@ -522,30 +618,6 @@
       "expiry": "unknown (gone-free price drop — verify before grabbing)",
       "source": "https://360-reader.com/paid-iphone-games-gone-free/",
       "wasPrice": "$0.99",
-      "dealKind": "gone-free",
-      "firstTimeFree": true,
-      "lastChecked": "2026-11-23"
-    }
-  },
-  {
-    "name": "8bitWar: Netherworld",
-    "appStoreId": "827101160",
-    "appStoreUrl": "https://apps.apple.com/us/app/8bitwar-netherworld/id827101160?uo=4",
-    "developer": "Rosendahl Software AB",
-    "category": "Entertainment",
-    "price": "Free",
-    "hasIAP": false,
-    "iapVerifiedDate": "2026-11-23",
-    "adsFree": true,
-    "adsCheckMethod": "listing",
-    "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple128/v4/0e/49/76/0e49762c-6632-846b-1ea3-33cedd350092/mzl.wnucliws.png/100x100bb.jpg",
-    "oneLine": "Strategy game: hire units, arrange formations and counter the enemy army across 180 levels — solo or online.",
-    "deal": {
-      "dateFound": "2026-11-23",
-      "offer": "Full game FREE (was $2.99): hire units and arrange them in formations to counter the enemy's army, across 180 levels, with local and online play. 4.8 stars (150 ratings). No in-app purchases.",
-      "expiry": "unknown (gone-free price drop — verify before grabbing)",
-      "source": "https://360-reader.com/paid-iphone-games-gone-free/",
-      "wasPrice": "$2.99",
       "dealKind": "gone-free",
       "firstTimeFree": true,
       "lastChecked": "2026-11-23"
@@ -1624,30 +1696,6 @@
     "price": "Free"
   },
   {
-    "name": "Waky Alarm - Start proud today",
-    "appStoreId": "6748906275",
-    "appStoreUrl": "https://apps.apple.com/app/id6748906275",
-    "developer": "Another Door Inc.",
-    "category": "Lifestyle",
-    "price": "Free",
-    "hasIAP": false,
-    "iapVerifiedDate": "2026-10-18",
-    "adsTier": null,
-    "adsFree": true,
-    "adsCheckMethod": "listing",
-    "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c1/61/bc/c161bc31-2965-4675-9538-7cc94aabeeef/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.jpg",
-    "oneLine": "Mission alarm clock with daily quotes and customizable alarm screens — complete a task to silence the alarm so you actually wake up.",
-    "deal": {
-      "dateFound": "2026-10-18",
-      "offer": "Full paid app FREE (normally $1.99) — no unlock step, the app itself is now free.",
-      "expiry": null,
-      "source": "https://t.me/freegames/9214",
-      "wasPrice": "$1.99",
-      "dealKind": "app-gone-free",
-      "firstTimeFree": null
-    }
-  },
-  {
     "name": "Echoes of Vasteria",
     "appStoreId": "6749265146",
     "appStoreUrl": "https://apps.apple.com/us/app/echoes-of-vasteria/id6749265146",
@@ -1745,28 +1793,6 @@
     }
   },
   {
-    "appStoreId": "1059833211",
-    "appStoreUrl": "https://apps.apple.com/us/app/kanji-finder-flashcards/id1059833211",
-    "name": "Kanji Finder: Flashcards",
-    "developer": "Ziga Porenta",
-    "category": "Education",
-    "price": "Free",
-    "hasIAP": false,
-    "adsCheckMethod": "listing",
-    "adsFree": true,
-    "iconUrl": "",
-    "oneLine": "Kanji dictionary with spaced-repetition flashcards, quizzes and a Lock Screen widget.",
-    "deal": {
-      "offer": "Full app ($1.99 -> Free) — 1,235-kanji dictionary with spaced-repetition flashcards, stroke order, audio readings, quizzes and Kanji of the Day widgets.",
-      "dealKind": "gone-free",
-      "wasPrice": "US$1.99",
-      "firstTimeFree": false,
-      "dateFound": "2026-10-21",
-      "expiry": "limited time (not stated)",
-      "source": "https://t.me/freegames/9219"
-    }
-  },
-  {
     "adsCheckMethod": "listing",
     "adsFree": true,
     "appStoreId": "6811787488",
@@ -1829,12 +1855,12 @@
     "deal": {
       "dateFound": "2026-10-23",
       "offer": "Lifetime Pro FREE (normally US$29.99): the live App Store listing shows 'Three Routes Pro Lifetime $0.00' — grab the lifetime IAP from the in-app paywall while it's priced at zero. Unlocks unlimited route searches and all Pro features.",
-      "expiry": "extended past Nov 30 (Pro Lifetime still $0.00 on live listing Dec 1 — verify before grabbing)",
+      "expiry": "Pro Lifetime STILL $0.00 on live listing Dec 2 (window extended past Nov 30 — verify before grabbing)",
       "source": "@freegames",
       "wasPrice": "US$29.99",
       "dealKind": "free-unlock",
       "firstTimeFree": false,
-      "lastChecked": "2026-12-01"
+      "lastChecked": "2026-12-02"
     }
   },
   {
@@ -1928,29 +1954,6 @@
       "dealKind": "gone-free",
       "firstTimeFree": true,
       "lastChecked": "2026-11-14"
-    }
-  },
-  {
-    "name": "GoFTP Server",
-    "appStoreId": "1610864726",
-    "appStoreUrl": "https://apps.apple.com/us/app/goftp-server/id1610864726?uo=4",
-    "developer": "Leszek Szary",
-    "category": "Utilities",
-    "price": "Free",
-    "hasIAP": false,
-    "iapVerifiedDate": "2026-10-28",
-    "adsFree": true,
-    "adsCheckMethod": "listing",
-    "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/82/5c/ec/825cec02-f7c7-5e85-5c3e-b385b86a474a/AppIcon-0-0-1x_U007emarketing-0-6-0-0-85-220.png/100x100bb.jpg",
-    "oneLine": "Turn your iPhone into a Wi-Fi FTP server and move files to any computer — no cloud, no cables.",
-    "deal": {
-      "dateFound": "2026-10-28",
-      "offer": "Full app FREE (was $1.99): turn your iPhone into a Wi-Fi FTP server for fast file transfers to any computer. No cloud, no data collected.",
-      "expiry": "unknown (gone-free price drop — verify before grabbing)",
-      "source": "https://360-reader.com/paid-iphone-apps-gone-free/",
-      "wasPrice": "$1.99",
-      "dealKind": "gone-free",
-      "firstTimeFree": true
     }
   },
   {
@@ -2063,29 +2066,6 @@
       "expiry": "unknown (gone-free price drop — verify before grabbing)",
       "source": "https://360-reader.com/paid-iphone-games-gone-free/",
       "wasPrice": "$3.99",
-      "dealKind": "gone-free",
-      "firstTimeFree": true
-    }
-  },
-  {
-    "name": "Warships TPG",
-    "appStoreId": "6636465165",
-    "appStoreUrl": "https://apps.apple.com/us/app/warships-tpg/id6636465165",
-    "developer": "Leszek Szary",
-    "category": "Board",
-    "price": "Free",
-    "hasIAP": false,
-    "iapVerifiedDate": "2026-10-29",
-    "adsCheckMethod": "listing+description",
-    "adsFree": true,
-    "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b4/99/9d/b4999d70-137d-492b-7e31-e0cac73f221a/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/512x512bb.jpg",
-    "oneLine": "Classic Battleship on a 10×10 grid: solo, pass-and-play, Bluetooth/Wi-Fi, or right inside iMessage.",
-    "deal": {
-      "dateFound": "2026-10-29",
-      "offer": "Full game FREE (was $1.99): classic Battleship on a 10×10 grid — solo, pass-and-play, Bluetooth/Wi-Fi, or iMessage play. 4.4 stars (158 ratings), no in-app purchases, developer collects no data.",
-      "expiry": "unknown (gone-free price drop — verify before grabbing)",
-      "source": "https://360-reader.com/paid-iphone-games-gone-free/",
-      "wasPrice": "$1.99",
       "dealKind": "gone-free",
       "firstTimeFree": true
     }
@@ -2210,29 +2190,6 @@
   {
     "adsCheckMethod": "listing",
     "adsFree": true,
-    "appStoreId": "1111181830",
-    "appStoreUrl": "https://apps.apple.com/us/app/arduino-bluetooth-pro/id1111181830",
-    "category": "Developer Tools",
-    "deal": {
-      "dateFound": "2026-10-30",
-      "expiry": "unknown (gone-free price drop — verify before grabbing)",
-      "offer": "Full app FREE (was $2.99): Bluetooth serial monitor and controller for Arduino projects — custom controls, D-pad, and voice commands. No data collected.",
-      "source": "https://360-reader.com/paid-iphone-apps-gone-free/",
-      "wasPrice": "$2.99",
-      "dealKind": "gone-free",
-      "firstTimeFree": true
-    },
-    "developer": "Brian McIntosh",
-    "hasIAP": false,
-    "iapVerifiedDate": "2026-10-30",
-    "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/af/9d/59/af9d5917-9e92-0789-3445-58a43e19c64e/AppIcon-0-0-1x_U007emarketing-0-0-0-5-0-0-sRGB-0-0-0-GLES2_U002c0-512MB-85-220-0-0.png/100x100bb.jpg",
-    "name": "Arduino Bluetooth Pro",
-    "oneLine": "Bluetooth serial monitor and controller for Arduino projects — custom controls, D-pad and voice commands. No data collected.",
-    "price": "Free"
-  },
-  {
-    "adsCheckMethod": "listing",
-    "adsFree": true,
     "appStoreId": "6792025726",
     "appStoreUrl": "https://apps.apple.com/us/app/lilical/id6792025726",
     "category": "Productivity",
@@ -2252,29 +2209,6 @@
     "name": "LiLiCal",
     "oneLine": "Calendar and tasks that work with the system apps you already use — holidays for 37 regions, countdowns, widgets and a Pomodoro timer.",
     "price": "Free"
-  },
-  {
-    "name": "Towaga: Among Shadows",
-    "appStoreId": "1637913311",
-    "appStoreUrl": "https://apps.apple.com/us/app/towaga-among-shadows/id1637913311",
-    "developer": "Sunnyside SARL",
-    "category": "Games",
-    "price": "Free",
-    "hasIAP": false,
-    "iapVerifiedDate": "2026-10-30",
-    "adsCheckMethod": "listing",
-    "adsFree": true,
-    "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/a3/b1/1a/a3b11a67-feca-17f1-1110-048f04751b9a/AppIcon-1x_U007emarketing-0-7-0-85-220.png/100x100bb.jpg",
-    "oneLine": "Hand-drawn twin-stick action game: master the light, unlock spells and gear, and battle through 70+ levels across 4 game modes.",
-    "deal": {
-      "dateFound": "2026-10-30",
-      "offer": "Full game FREE (was $2.99): hand-drawn twin-stick action game, formerly on Apple Arcade — master the light, unlock spells and gear, 70+ levels, 4 game modes. 4.9 stars (96 ratings).",
-      "expiry": "unknown (gone-free price drop — verify before grabbing)",
-      "source": "@freegames",
-      "wasPrice": "$2.99",
-      "dealKind": "gone-free",
-      "firstTimeFree": true
-    }
   },
   {
     "name": "ArcEmu",
@@ -2460,29 +2394,6 @@
       "expiry": "unknown (gone-free price drop — verify before grabbing)",
       "source": "https://9to5toys.com/2026/11/02/app-store-deals-kingdom-rush-frontiers-td/",
       "wasPrice": "$1",
-      "dealKind": "gone-free",
-      "firstTimeFree": true
-    }
-  },
-  {
-    "name": "Magic 8 Ball: Talking Oracle",
-    "appStoreId": "1512596471",
-    "appStoreUrl": "https://apps.apple.com/us/app/magic-8-ball-talking-oracle/id1512596471",
-    "developer": "Nurhan Ilhanov",
-    "category": "Entertainment",
-    "price": "Free",
-    "hasIAP": false,
-    "iapVerifiedDate": "2026-11-02",
-    "adsFree": true,
-    "adsCheckMethod": "listing",
-    "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/25/eb/66/25eb663a-773d-b0da-dadd-e419617a5b84/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
-    "oneLine": "The classic toy rebuilt: ask out loud, shake, and hear the answer spoken back in 19 languages — no ads, no account, fully offline.",
-    "deal": {
-      "dateFound": "2026-11-02",
-      "offer": "Full app FREE (was $5): ask a question, shake, and the ball speaks its answer aloud in your language — 19 languages, 556-quote mode, Apple Watch app, no ads, no tracking, no data collected, no in-app purchases.",
-      "expiry": "unknown (gone-free price drop — verify before grabbing)",
-      "source": "https://9to5toys.com/2026/11/02/app-store-deals-kingdom-rush-frontiers-td/",
-      "wasPrice": "$5",
       "dealKind": "gone-free",
       "firstTimeFree": true
     }
@@ -2867,29 +2778,6 @@
     }
   },
   {
-    "name": "Soccer Time Track: Workout Log",
-    "appStoreId": "6791397600",
-    "appStoreUrl": "https://apps.apple.com/us/app/soccer-time-track-workout-log/id6791397600",
-    "developer": "Weiren Hsiao",
-    "category": "Sports",
-    "price": "Free",
-    "hasIAP": false,
-    "iapVerifiedDate": "2026-11-06",
-    "adsFree": true,
-    "adsCheckMethod": "listing+description",
-    "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c0/20/b4/c020b4c1-fb37-0556-a613-10249c7d0f87/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
-    "oneLine": "Turns Apple Watch into a soccer match-day tracker — field time, sprints, distance, heart rate and match stats, with no ads or account.",
-    "deal": {
-      "dateFound": "2026-11-06",
-      "offer": "FREE (normally $4.99): full soccer match tracker with Apple Watch — field time, sprints, speed, heart rate and match stats.",
-      "expiry": "unknown (limited-time promo — verify before grabbing)",
-      "source": "https://t.me/freegames/9267",
-      "wasPrice": "$4.99",
-      "dealKind": "gone-free",
-      "firstTimeFree": false
-    }
-  },
-  {
     "name": "Check It Again",
     "appStoreId": "6760605393",
     "appStoreUrl": "https://apps.apple.com/us/app/check-it-again/id6760605393",
@@ -3131,29 +3019,6 @@
     }
   },
   {
-    "name": "Neo Monsters",
-    "appStoreId": "983143183",
-    "appStoreUrl": "https://apps.apple.com/us/app/neo-monsters/id983143183",
-    "developer": "ZigZaGame Inc.",
-    "category": "Games",
-    "price": "Free",
-    "hasIAP": true,
-    "iapVerifiedDate": "2026-11-11",
-    "adsFree": true,
-    "adsCheckMethod": "listing",
-    "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/98/a5/e8/98a5e8bd-fd63-3422-9fa4-edc4ceb2590d/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
-    "oneLine": "Monster-collecting strategy RPG — capture, train and evolve 3,000+ monsters, 4v4 turn-based battles, 60+ hour campaign, real-time PvP.",
-    "deal": {
-      "dateFound": "2026-11-11",
-      "offer": "Full game FREE (was $0.99): monster-collecting strategy RPG — capture, train and evolve 3,000+ monsters, 4v4 turn-based battles, 60+ hour campaign and real-time PvP. Gems are optional IAP ($0.99–$79.99) and the listing flags loot boxes.",
-      "expiry": "unknown (gone-free price drop — verify before grabbing)",
-      "source": "https://360-reader.com/paid-iphone-games-gone-free/",
-      "wasPrice": "$0.99",
-      "dealKind": "gone-free",
-      "firstTimeFree": true
-    }
-  },
-  {
     "name": "Riddonkulous: Word Riddles",
     "appStoreId": "6760267855",
     "appStoreUrl": "https://apps.apple.com/us/app/riddonkulous-word-riddles/id6760267855",
@@ -3317,29 +3182,6 @@
     }
   },
   {
-    "name": "Rogue Hearts",
-    "appStoreId": "1212726570",
-    "appStoreUrl": "https://apps.apple.com/us/app/rogue-hearts/id1212726570",
-    "developer": "NINETAIL Co., Ltd.",
-    "category": "Games",
-    "price": "Free",
-    "hasIAP": true,
-    "iapVerifiedDate": "2026-11-15",
-    "adsFree": true,
-    "adsCheckMethod": "listing",
-    "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple115/v4/44/9e/95/449e9576-f16b-59cc-2d70-62a5934faec8/AppIcon-1x_U007emarketing-0-6-85-220-0.png/100x100bb.jpg",
-    "oneLine": "Modern rogue-like dungeon crawler: explore randomly generated dungeons, fight boss monsters and earn loot — network connection required.",
-    "deal": {
-      "dateFound": "2026-11-15",
-      "offer": "Full game FREE (was $1): modern rogue-like dungeon crawler — explore randomly generated dungeons, fight boss monsters and earn loot. 4.3 stars (326 ratings). Crystals are optional in-app purchases ($0.99–$49.99). Note: network connection required, 490 MB download.",
-      "expiry": "unknown (gone-free price drop — verify before grabbing)",
-      "source": "https://9to5toys.com/2026/11/13/ios-app-deals-sagrada/",
-      "wasPrice": "$1",
-      "dealKind": "gone-free",
-      "firstTimeFree": true
-    }
-  },
-  {
     "name": "Brightly - Fix Dark Photos",
     "appStoreId": "1270382069",
     "appStoreUrl": "https://apps.apple.com/us/app/brightly-fix-dark-photos/id1270382069",
@@ -3358,29 +3200,6 @@
       "expiry": "unknown (gone-free price drop — verify before grabbing)",
       "source": "https://www.archynewsy.com/android-and-ios-apps-available-for-free-or-at-a-discount/",
       "wasPrice": "145 Kč",
-      "dealKind": "gone-free",
-      "firstTimeFree": true
-    }
-  },
-  {
-    "name": "The Mutiny",
-    "appStoreId": "1524415528",
-    "appStoreUrl": "https://apps.apple.com/us/app/the-mutiny/id1524415528",
-    "developer": "Luis Dalmasy",
-    "category": "Games",
-    "price": "Free",
-    "hasIAP": false,
-    "iapVerifiedDate": "2026-11-15",
-    "adsFree": true,
-    "adsCheckMethod": "listing",
-    "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c5/bf/75/c5bf7565-cd43-6a0e-6000-bf73ddd6fce7/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
-    "oneLine": "Third-person zombie survival RPG from a solo dev: open world, crafting, farming, base building and horde mode — solo or online co-op.",
-    "deal": {
-      "dateFound": "2026-11-15",
-      "offer": "Full game FREE (was 115 Kč): third-person zombie survival RPG from a solo developer — open world, crafting, farming, base building and horde mode, solo or online co-op. 4.2 stars (22 ratings). No in-app purchases, developer collects no data. Note: 1.5 GB download.",
-      "expiry": "unknown (gone-free price drop — verify before grabbing)",
-      "source": "https://www.archynewsy.com/android-and-ios-apps-available-for-free-or-at-a-discount/",
-      "wasPrice": "115 Kč",
       "dealKind": "gone-free",
       "firstTimeFree": true
     }
@@ -3525,7 +3344,7 @@
       "wasPrice": "$79.99",
       "dealKind": "free-unlock",
       "firstTimeFree": false,
-      "lastChecked": "2026-12-01"
+      "lastChecked": "2026-12-02"
     }
   },
   {
@@ -3553,30 +3372,6 @@
     }
   },
   {
-    "name": "Oasis: Sleep & Nature Sounds",
-    "appStoreId": "6759493932",
-    "appStoreUrl": "https://apps.apple.com/us/app/oasis-sleep-nature-sounds/id6759493932?uo=4",
-    "developer": "Jonathan Luquet",
-    "category": "Health & Fitness",
-    "price": "Free",
-    "hasIAP": true,
-    "iapVerifiedDate": "2026-11-26",
-    "adsFree": true,
-    "adsCheckMethod": "listing",
-    "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ab/e0/f8/abe0f81a-a49b-7e7e-7384-6a4f00b36c7e/AppIcon-0-0-1x_U007ephone-0-1-sRGB-85-220.png/100x100bb.jpg",
-    "oneLine": "Nature sounds for sleep and focus — 120 recordings from 43 countries, binaural beats, focus sessions and offline listening. No account, no ads.",
-    "deal": {
-      "dateFound": "2026-11-26",
-      "offer": "FREE Lifetime unlock (Oasis Infinite, normally $24.99): the listing itself says 'Lifetime Oasis Infinite is free until December 1' — open the app, choose Lifetime and confirm only if Apple's sheet shows $0.00. 120 nature recordings, binaural beats, focus sessions, offline listening. 5.0 stars (7 ratings — brand-new app, offer confirmed on the live listing). No ads, no account.",
-      "expiry": "ends Dec 1, 2026 (stated on the live App Store listing — verify before grabbing)",
-      "source": "https://haowego.com/en/offer/oasis-infinite-free-lifetime-black-friday-2026/",
-      "wasPrice": "$24.99",
-      "dealKind": "free-unlock",
-      "firstTimeFree": false,
-      "lastChecked": "2026-12-01"
-    }
-  },
-  {
     "name": "Watch Tuner Lite",
     "appStoreId": "968820626",
     "appStoreUrl": "https://apps.apple.com/us/app/watch-tuner-lite/id968820626?uo=4",
@@ -3595,30 +3390,6 @@
       "expiry": "unknown (gone-free price drop — verify before grabbing)",
       "source": "https://360-reader.com/paid-iphone-apps-gone-free/",
       "wasPrice": "$1.99",
-      "dealKind": "gone-free",
-      "firstTimeFree": true,
-      "lastChecked": "2026-11-26"
-    }
-  },
-  {
-    "name": "GALAXIA: Arcade Game",
-    "appStoreId": "1153954222",
-    "appStoreUrl": "https://apps.apple.com/us/app/galaxia-arcade-game/id1153954222?uo=4",
-    "developer": "Thye Chean Lim",
-    "category": "Games",
-    "price": "Free",
-    "hasIAP": false,
-    "iapVerifiedDate": "2026-11-26",
-    "adsFree": true,
-    "adsCheckMethod": "listing+description",
-    "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/42/4e/b5/424eb548-09f0-1fba-8c30-1dbcb180faa7/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.jpeg/100x100bb.jpg",
-    "oneLine": "Retro space shooter — Space Invaders meets Galaxian with 3D backgrounds and power-ups. Family friendly, no ads.",
-    "deal": {
-      "dateFound": "2026-11-26",
-      "offer": "Full game FREE (was $0.99): classic arcade space shooting — blast waves of aliens, dodge attacks, grab power-ups, in modern and retro styles. 3.5 stars (20 ratings). No in-app purchases, no ads per the listing, collects no data.",
-      "expiry": "unknown (gone-free price drop — verify before grabbing)",
-      "source": "https://360-reader.com/paid-iphone-games-gone-free/",
-      "wasPrice": "$0.99",
       "dealKind": "gone-free",
       "firstTimeFree": true,
       "lastChecked": "2026-11-26"
