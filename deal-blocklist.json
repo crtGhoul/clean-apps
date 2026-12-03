@@ -353,5 +353,15 @@
     "name": "GALAXIA: Arcade Game",
     "reason": "expired: price back to $1.99 on live US listing (was Free; verified 2026-12-02)",
     "dateBlocked": "2026-12-02"
+  },
+  {
+    "name": "Kilogrid",
+    "reason": "expired: price back to $12.90 on live US listing (was Free; verified 2026-12-03)",
+    "dateBlocked": "2026-12-03"
+  },
+  {
+    "name": "YouPlay: AdBlock Video Browser",
+    "reason": "expired: YouPlay Premium Lifetime back to $5.99 on live US listing (was $0.00; Black Friday promo ended; verified 2026-12-03)",
+    "dateBlocked": "2026-12-03"
   }
 ]
