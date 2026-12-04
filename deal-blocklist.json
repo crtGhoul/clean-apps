@@ -363,5 +363,10 @@
     "name": "YouPlay: AdBlock Video Browser",
     "reason": "expired: YouPlay Premium Lifetime back to $5.99 on live US listing (was $0.00; Black Friday promo ended; verified 2026-12-03)",
     "dateBlocked": "2026-12-03"
+  },
+  {
+    "name": "Patterns: Daily Habits",
+    "reason": "expired: Pro Lifetime back to $4.99 on live US listing (was $0.00; Black Friday promo ended; verified 2026-12-04)",
+    "dateBlocked": "2026-12-04"
   }
 ]
