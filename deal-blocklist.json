@@ -368,5 +368,15 @@
     "name": "Patterns: Daily Habits",
     "reason": "expired: Pro Lifetime back to $4.99 on live US listing (was $0.00; Black Friday promo ended; verified 2026-12-04)",
     "dateBlocked": "2026-12-04"
+  },
+  {
+    "name": "Numerology",
+    "reason": "expired: price back to $0.99 on live US listing (verified 2026-12-06, 360-reader re-check)",
+    "dateBlocked": "2026-12-06"
+  },
+  {
+    "name": "CRACKED! Vault Puzzle",
+    "reason": "expired: free full-game promo gone from promies active list Dec 6 (all 12 pages checked); detail page now shows $4.99->$1.99 discount instead of FREE (verified 2026-12-06)",
+    "dateBlocked": "2026-12-06"
   }
 ]
