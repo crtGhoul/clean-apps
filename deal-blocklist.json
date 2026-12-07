@@ -378,5 +378,30 @@
     "name": "CRACKED! Vault Puzzle",
     "reason": "expired: free full-game promo gone from promies active list Dec 6 (all 12 pages checked); detail page now shows $4.99->$1.99 discount instead of FREE (verified 2026-12-06)",
     "dateBlocked": "2026-12-06"
+  },
+  {
+    "name": "Escape from Crimson Manor Ep.1",
+    "reason": "expired: free weekend ended Dec 6-7, 2026 — price back to $2.99 on live US listing (verified 2026-12-07)",
+    "dateBlocked": "2026-12-07"
+  },
+  {
+    "name": "LaZ Viz Audio Visualizer",
+    "reason": "expired: price back to $4.99 on live US listing (verified 2026-12-07)",
+    "dateBlocked": "2026-12-07"
+  },
+  {
+    "name": "SynaPad: AI Notes & Mind Maps",
+    "reason": "expired: promies campaign page shows 'All Codes Claimed' (verified 2026-12-07)",
+    "dateBlocked": "2026-12-07"
+  },
+  {
+    "name": "PlanNplate : Meal Planner",
+    "reason": "expired: OzBargain page marked EXPIRED, Cyber Monday offer ended Dec 7, 2026 (verified 2026-12-07)",
+    "dateBlocked": "2026-12-07"
+  },
+  {
+    "name": "Calc4Key",
+    "reason": "expired: price back to $0.99 on live US listing (verified 2026-12-07)",
+    "dateBlocked": "2026-12-07"
   }
 ]
