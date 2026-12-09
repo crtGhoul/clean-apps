@@ -217,5 +217,21 @@
     "oldVersion": "1.2.9",
     "newVersion": "1.4.0",
     "whatChanged": "added In-App Purchases label"
+  },
+  {
+    "name": "Radio France - podcast, direct",
+    "appStoreId": "310211433",
+    "dateFlagged": "2026-12-09",
+    "oldVersion": "10.2.0",
+    "newVersion": "10.3.0",
+    "whatChanged": "serves ads (was ad-free tier none): reviewer reports an ad on app open that takes a few seconds; French reviews report ads throughout the app ('de la pub partout', pause button dead during ads)"
+  },
+  {
+    "name": "Xproguard Password Manager",
+    "appStoreId": "6504745518",
+    "dateFlagged": "2026-12-09",
+    "oldVersion": "1.1.8",
+    "newVersion": "1.1.8",
+    "whatChanged": "went paid ($49.99)"
   }
 ]
