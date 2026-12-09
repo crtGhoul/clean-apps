@@ -1,398 +1,461 @@
 [
   {
+    "appStoreId": "1212616790",
+    "name": "Microsoft To Do",
+    "oldVersion": "2.183",
+    "newVersion": "2.184",
+    "dateDetected": "2026-12-09",
+    "status": "reverified",
+    "date": "2026-12-09"
+  },
+  {
+    "appStoreId": "714464092",
+    "name": "Windows App Mobile",
+    "oldVersion": "11.4.1",
+    "newVersion": "11.4.2",
+    "dateDetected": "2026-12-09",
+    "status": "reverified",
+    "date": "2026-12-09"
+  },
+  {
+    "appStoreId": "1029207872",
+    "name": "Google Keep",
+    "oldVersion": "2.2026.47101",
+    "newVersion": "2.2026.49100",
+    "dateDetected": "2026-12-09",
+    "status": "reverified",
+    "date": "2026-12-09"
+  },
+  {
     "appStoreId": "1353634006",
     "name": "Google Tasks",
-    "oldVersion": "26.46.0",
-    "newVersion": "26.48.1",
-    "dateDetected": "2026-12-02",
+    "oldVersion": "26.48.1",
+    "newVersion": "26.49.0",
+    "dateDetected": "2026-12-09",
     "status": "reverified",
-    "date": "2026-12-02"
+    "date": "2026-12-09"
   },
   {
     "appStoreId": "414706506",
     "name": "Google Translate",
-    "oldVersion": "10.47.382",
-    "newVersion": "10.49.400",
-    "dateDetected": "2026-12-02",
+    "oldVersion": "10.49.400",
+    "newVersion": "10.50.421",
+    "dateDetected": "2026-12-09",
     "status": "reverified",
-    "date": "2026-12-02"
+    "date": "2026-12-09"
   },
   {
-    "appStoreId": "1217793794",
-    "name": "2FAS",
-    "oldVersion": "6.0.3",
-    "newVersion": "6.0.4",
-    "dateDetected": "2026-12-02",
+    "appStoreId": "1513554812",
+    "name": "Zotero",
+    "oldVersion": "2.0.8",
+    "newVersion": "2.0.9",
+    "dateDetected": "2026-12-09",
     "status": "reverified",
-    "date": "2026-12-02"
+    "date": "2026-12-09"
   },
   {
-    "appStoreId": "439438619",
-    "name": "Snapseed: Photo Editor",
-    "oldVersion": "4.2.2",
-    "newVersion": "4.2.3",
-    "dateDetected": "2026-12-02",
+    "appStoreId": "1470499037",
+    "name": "Tailscale",
+    "oldVersion": "1.104.7",
+    "newVersion": "1.106.4",
+    "dateDetected": "2026-12-09",
     "status": "reverified",
-    "date": "2026-12-02"
+    "date": "2026-12-09"
   },
   {
-    "appStoreId": "6449580241",
-    "name": "Blackmagic Camera",
-    "oldVersion": "3.5.3",
-    "newVersion": "3.5.4",
-    "dateDetected": "2026-12-02",
+    "appStoreId": "1491270519",
+    "name": "Audius Music",
+    "oldVersion": "1.1.203",
+    "newVersion": "1.1.204",
+    "dateDetected": "2026-12-09",
     "status": "reverified",
-    "date": "2026-12-02"
+    "date": "2026-12-09"
   },
   {
-    "appStoreId": "401928833",
-    "name": "NRK Radio",
-    "oldVersion": "23.6",
-    "newVersion": "23.6.1",
-    "dateDetected": "2026-12-02",
+    "appStoreId": "6449982385",
+    "name": "Lucent Camera",
+    "oldVersion": "1.22",
+    "newVersion": "1.3",
+    "dateDetected": "2026-12-09",
     "status": "reverified",
-    "date": "2026-12-02"
+    "date": "2026-12-09"
   },
   {
-    "appStoreId": "343544214",
-    "name": "SVT Play",
-    "oldVersion": "10.28.0",
-    "newVersion": "10.29.0",
-    "dateDetected": "2026-12-02",
+    "appStoreId": "310211433",
+    "name": "Radio France - podcast, direct",
+    "oldVersion": "10.2.0",
+    "newVersion": "10.3.0",
+    "dateDetected": "2026-12-09",
+    "status": "flagged-traitor",
+    "date": "2026-12-09"
+  },
+  {
+    "appStoreId": "542317657",
+    "name": "Yle Areena",
+    "oldVersion": "11.7.0",
+    "newVersion": "12.0.0",
+    "dateDetected": "2026-12-09",
     "status": "reverified",
-    "date": "2026-12-02"
+    "date": "2026-12-09"
+  },
+  {
+    "appStoreId": "405028510",
+    "name": "ARTE.tv",
+    "oldVersion": "6.8",
+    "newVersion": "6.9",
+    "dateDetected": "2026-12-09",
+    "status": "reverified",
+    "date": "2026-12-09"
   },
   {
     "appStoreId": "385114898",
     "name": "NRK TV",
-    "oldVersion": "26.47.0",
-    "newVersion": "26.48.0",
-    "dateDetected": "2026-12-02",
+    "oldVersion": "26.48.0",
+    "newVersion": "26.49.0",
+    "dateDetected": "2026-12-09",
     "status": "reverified",
-    "date": "2026-12-02"
+    "date": "2026-12-09"
   },
   {
-    "appStoreId": "1633234600",
-    "name": "Vivaldi",
-    "oldVersion": "8.3.4193.19",
-    "newVersion": "8.3.4193.26",
-    "dateDetected": "2026-12-02",
+    "appStoreId": "490989206",
+    "name": "Yr.no",
+    "oldVersion": "6.5.3",
+    "newVersion": "6.5.4",
+    "dateDetected": "2026-12-09",
     "status": "reverified",
-    "date": "2026-12-02"
+    "date": "2026-12-09"
   },
   {
-    "appStoreId": "388497605",
-    "name": "Google Authenticator",
-    "oldVersion": "5.2.1",
-    "newVersion": "5.2.3",
-    "dateDetected": "2026-12-02",
+    "appStoreId": "318698524",
+    "name": "Google Voice",
+    "oldVersion": "26.46",
+    "newVersion": "26.48",
+    "dateDetected": "2026-12-09",
     "status": "reverified",
-    "date": "2026-12-02"
-  },
-  {
-    "appStoreId": "422663827",
-    "name": "Duo Mobile",
-    "oldVersion": "4.126.0",
-    "newVersion": "4.127.0",
-    "dateDetected": "2026-12-02",
-    "status": "reverified",
-    "date": "2026-12-02"
+    "date": "2026-12-09"
   },
   {
     "appStoreId": "1500780518",
     "name": "Medito: Mindfulness Meditation",
-    "oldVersion": "2611.17.0",
-    "newVersion": "2611.26.0",
-    "dateDetected": "2026-12-02",
+    "oldVersion": "2611.26.0",
+    "newVersion": "2612.5.0",
+    "dateDetected": "2026-12-09",
     "status": "reverified",
-    "date": "2026-12-02"
+    "date": "2026-12-09"
   },
   {
-    "appStoreId": "529160691",
-    "name": "First Aid: American Red Cross",
-    "oldVersion": "4.3",
-    "newVersion": "4.4",
-    "dateDetected": "2026-12-02",
+    "appStoreId": "1050970557",
+    "name": "Google Arts & Culture",
+    "oldVersion": "11.17.1",
+    "newVersion": "11.18.1",
+    "dateDetected": "2026-12-09",
     "status": "reverified",
-    "date": "2026-12-02"
-  },
-  {
-    "appStoreId": "1378467217",
-    "name": "Khan Academy Kids",
-    "oldVersion": "9.0.3",
-    "newVersion": "9.0.4",
-    "dateDetected": "2026-12-02",
-    "status": "reverified",
-    "date": "2026-12-02"
-  },
-  {
-    "appStoreId": "580643740",
-    "name": "Hoopla: Your Library Anywhere",
-    "oldVersion": "5.0.4",
-    "newVersion": "5.1.1",
-    "dateDetected": "2026-12-02",
-    "status": "reverified",
-    "date": "2026-12-02"
+    "date": "2026-12-09"
   },
   {
     "appStoreId": "560442518",
     "name": "Smiling Mind: Mental Wellbeing",
-    "oldVersion": "8.0.8",
-    "newVersion": "8.0.9",
-    "dateDetected": "2026-12-02",
+    "oldVersion": "8.0.9",
+    "newVersion": "8.1.0",
+    "dateDetected": "2026-12-09",
     "status": "reverified",
-    "date": "2026-12-02"
+    "date": "2026-12-09"
   },
   {
-    "appStoreId": "293622097",
-    "name": "Google Earth",
-    "oldVersion": "10.127.83",
-    "newVersion": "10.129.0",
-    "dateDetected": "2026-12-02",
+    "appStoreId": "334325516",
+    "name": "NASA",
+    "oldVersion": "6.94",
+    "newVersion": "6.95",
+    "dateDetected": "2026-12-09",
     "status": "reverified",
-    "date": "2026-12-02"
+    "date": "2026-12-09"
   },
   {
     "appStoreId": "974748812",
     "name": "GIPHY: The GIF Search Engine",
-    "oldVersion": "4.19.5",
-    "newVersion": "4.19.6",
-    "dateDetected": "2026-12-02",
+    "oldVersion": "4.19.6",
+    "newVersion": "4.19.7",
+    "dateDetected": "2026-12-09",
     "status": "reverified",
-    "date": "2026-12-02"
-  },
-  {
-    "appStoreId": "284993459",
-    "name": "Shazam: Find Music & Concerts",
-    "oldVersion": "27.3",
-    "newVersion": "27.4",
-    "dateDetected": "2026-12-02",
-    "status": "reverified",
-    "date": "2026-12-02"
+    "date": "2026-12-09"
   },
   {
     "appStoreId": "323229106",
     "name": "Waze Navigation & Live Traffic",
-    "oldVersion": "5.28.5.0",
-    "newVersion": "5.29.0.0",
-    "dateDetected": "2026-12-02",
+    "oldVersion": "5.29.0.0",
+    "newVersion": "5.29.5.0",
+    "dateDetected": "2026-12-09",
     "status": "reverified",
-    "date": "2026-12-02"
+    "date": "2026-12-09"
   },
   {
     "appStoreId": "284910350",
     "name": "Yelp: Food, Services & Reviews",
-    "oldVersion": "26.48.0",
-    "newVersion": "26.49.0",
-    "dateDetected": "2026-12-02",
+    "oldVersion": "26.49.0",
+    "newVersion": "26.50.0",
+    "dateDetected": "2026-12-09",
     "status": "reverified",
-    "date": "2026-12-02"
+    "date": "2026-12-09"
+  },
+  {
+    "appStoreId": "292987597",
+    "name": "White Noise Lite",
+    "oldVersion": "9.0.10",
+    "newVersion": "9.5",
+    "dateDetected": "2026-12-09",
+    "status": "reverified",
+    "date": "2026-12-09"
   },
   {
     "appStoreId": "315241195",
     "name": "Xe Money Transfer & Currency",
-    "oldVersion": "8.0.20",
-    "newVersion": "8.0.21",
-    "dateDetected": "2026-12-02",
+    "oldVersion": "8.0.21",
+    "newVersion": "8.0.22",
+    "dateDetected": "2026-12-09",
     "status": "reverified",
-    "date": "2026-12-02"
-  },
-  {
-    "appStoreId": "376888389",
-    "name": "trivago: Compare hotel prices",
-    "oldVersion": "7.3.0",
-    "newVersion": "7.4.0",
-    "dateDetected": "2026-12-02",
-    "status": "reverified",
-    "date": "2026-12-02"
+    "date": "2026-12-09"
   },
   {
     "appStoreId": "415458524",
     "name": "Skyscanner Flights & Travel",
-    "oldVersion": "7.219",
-    "newVersion": "7.220",
-    "dateDetected": "2026-12-02",
+    "oldVersion": "7.220",
+    "newVersion": "7.221",
+    "dateDetected": "2026-12-09",
     "status": "reverified",
-    "date": "2026-12-02"
+    "date": "2026-12-09"
   },
   {
     "appStoreId": "305204535",
     "name": "KAYAK: Flights, Hotels & Cars",
-    "oldVersion": "299.0.0",
-    "newVersion": "299.0.1",
-    "dateDetected": "2026-12-02",
+    "oldVersion": "299.0.1",
+    "newVersion": "300.0.0",
+    "dateDetected": "2026-12-09",
     "status": "reverified",
-    "date": "2026-12-02"
+    "date": "2026-12-09"
   },
   {
-    "appStoreId": "470493202",
-    "name": "RTÉ Listen",
-    "oldVersion": "30.28.0 (300)",
-    "newVersion": "30.29.0 (301)",
-    "dateDetected": "2026-12-02",
+    "appStoreId": "904052407",
+    "name": "Hopper: Flights, Hotels & Cars",
+    "oldVersion": "7.122.1",
+    "newVersion": "7.123.0",
+    "dateDetected": "2026-12-09",
     "status": "reverified",
-    "date": "2026-12-02"
+    "date": "2026-12-09"
+  },
+  {
+    "appStoreId": "325946767",
+    "name": "CBC Listen",
+    "oldVersion": "7.9.0",
+    "newVersion": "7.10.0",
+    "dateDetected": "2026-12-09",
+    "status": "reverified",
+    "date": "2026-12-09"
   },
   {
     "appStoreId": "6745342698",
     "name": "uBlock Origin Lite",
-    "oldVersion": "2026.1124.1811",
-    "newVersion": "2026.1127.1828",
-    "dateDetected": "2026-12-02",
+    "oldVersion": "2026.1127.1828",
+    "newVersion": "2026.1204.2038",
+    "dateDetected": "2026-12-09",
     "status": "reverified",
-    "date": "2026-12-02"
+    "date": "2026-12-09"
   },
   {
-    "appStoreId": "1353224144",
-    "name": "Seek by iNaturalist",
-    "oldVersion": "2.18.2",
-    "newVersion": "2.18.3",
-    "dateDetected": "2026-12-02",
+    "appStoreId": "545311423",
+    "name": "Superhero Comic Book Maker",
+    "oldVersion": "2.3.3",
+    "newVersion": "2.3.4",
+    "dateDetected": "2026-12-09",
     "status": "reverified",
-    "date": "2026-12-02"
+    "date": "2026-12-09"
   },
   {
-    "appStoreId": "6476327393",
-    "name": "YouTube Create: Video editor",
-    "oldVersion": "0.153.945",
-    "newVersion": "0.155.1",
-    "dateDetected": "2026-12-02",
+    "appStoreId": "1486159728",
+    "name": "LEGO® Builder: 3D Instructions",
+    "oldVersion": "4.4.0",
+    "newVersion": "4.4.1",
+    "dateDetected": "2026-12-09",
     "status": "reverified",
-    "date": "2026-12-02"
+    "date": "2026-12-09"
   },
   {
-    "appStoreId": "6770309003",
-    "name": "LISTND - Podcast Player",
-    "oldVersion": "1.1.2",
-    "newVersion": "1.1.3",
-    "dateDetected": "2026-12-02",
+    "appStoreId": "6809212757",
+    "name": "Filio - File Manager",
+    "oldVersion": "1.0.10",
+    "newVersion": "1.0.14",
+    "dateDetected": "2026-12-09",
     "status": "reverified",
-    "date": "2026-12-02"
+    "date": "2026-12-09"
   },
   {
-    "appStoreId": "6828163879",
-    "name": "Football Kick Live: Soccer",
-    "oldVersion": "1.2.1",
-    "newVersion": "1.3.1",
-    "dateDetected": "2026-12-02",
+    "appStoreId": "907913367",
+    "name": "Colored Note",
+    "oldVersion": "5.12",
+    "newVersion": "5.13",
+    "dateDetected": "2026-12-09",
     "status": "reverified",
-    "date": "2026-12-02"
-  },
-  {
-    "appStoreId": "6828098466",
-    "name": "Bitfold: Retro Game Emulator",
-    "oldVersion": "1.3.1",
-    "newVersion": "1.3.4",
-    "dateDetected": "2026-12-02",
-    "status": "reverified",
-    "date": "2026-12-02"
-  },
-  {
-    "appStoreId": "6829163472",
-    "name": "Pockling: Cute Virtual Pet",
-    "oldVersion": "1.3.2",
-    "newVersion": "1.5.1",
-    "dateDetected": "2026-12-02",
-    "status": "reverified",
-    "date": "2026-12-02"
+    "date": "2026-12-09"
   },
   {
     "appStoreId": "1314362549",
     "name": "Class Calc Graphing Calculator",
-    "oldVersion": "1.13.4",
-    "newVersion": "1.13.5",
-    "dateDetected": "2026-12-02",
+    "oldVersion": "1.13.5",
+    "newVersion": "1.13.7",
+    "dateDetected": "2026-12-09",
     "status": "reverified",
-    "date": "2026-12-02"
+    "date": "2026-12-09"
   },
   {
-    "appStoreId": "1388315272",
-    "name": "Keepery: Password Manager",
-    "oldVersion": "3.0",
-    "newVersion": "3.0.1",
-    "dateDetected": "2026-12-02",
+    "appStoreId": "1554958775",
+    "name": "Damage Calculator",
+    "oldVersion": "5.0",
+    "newVersion": "5.1.1",
+    "dateDetected": "2026-12-09",
     "status": "reverified",
-    "date": "2026-12-02"
+    "date": "2026-12-09"
   },
   {
-    "appStoreId": "1489172068",
-    "name": "eBoox - fb2 ePub book reader",
-    "oldVersion": "2.23.3",
-    "newVersion": "2.24",
-    "dateDetected": "2026-12-02",
+    "appStoreId": "6785608571",
+    "name": "Insight Weather",
+    "oldVersion": "1.09",
+    "newVersion": "2.0",
+    "dateDetected": "2026-12-09",
     "status": "reverified",
-    "date": "2026-12-02"
+    "date": "2026-12-09"
+  },
+  {
+    "appStoreId": "6818778080",
+    "name": "Weather: Live",
+    "oldVersion": "1.3",
+    "newVersion": "1.4",
+    "dateDetected": "2026-12-09",
+    "status": "reverified",
+    "date": "2026-12-09"
+  },
+  {
+    "appStoreId": "6825812171",
+    "name": "IDentify Authenticator",
+    "oldVersion": "1.1.0",
+    "newVersion": "1.3.0",
+    "dateDetected": "2026-12-09",
+    "status": "reverified",
+    "date": "2026-12-09"
+  },
+  {
+    "appStoreId": "658916407",
+    "name": "GQueues: To Do List & Tasks",
+    "oldVersion": "2.1.1",
+    "newVersion": "2.3.0",
+    "dateDetected": "2026-12-09",
+    "status": "reverified",
+    "date": "2026-12-09"
   },
   {
     "appStoreId": "1600187490",
     "name": "feeeed: rss reader and more",
-    "oldVersion": "30",
-    "newVersion": "31",
-    "dateDetected": "2026-12-02",
+    "oldVersion": "31",
+    "newVersion": "32",
+    "dateDetected": "2026-12-09",
     "status": "reverified",
-    "date": "2026-12-02"
+    "date": "2026-12-09"
   },
   {
-    "appStoreId": "6746400449",
-    "name": "KRed Reader-Epub chm txt pdf",
-    "oldVersion": "1.6.1",
-    "newVersion": "1.6.2",
-    "dateDetected": "2026-12-02",
+    "appStoreId": "6745493906",
+    "name": "SubFeeds: AI RSS Reader",
+    "oldVersion": "1.1.21",
+    "newVersion": "1.1.22",
+    "dateDetected": "2026-12-09",
     "status": "reverified",
-    "date": "2026-12-02"
+    "date": "2026-12-09"
   },
   {
     "appStoreId": "6759867397",
     "name": "Atelier Reader with RSS",
-    "oldVersion": "2.4",
-    "newVersion": "2.4.1",
-    "dateDetected": "2026-12-02",
+    "oldVersion": "2.4.1",
+    "newVersion": "2.5.1",
+    "dateDetected": "2026-12-09",
     "status": "reverified",
-    "date": "2026-12-02"
-  },
-  {
-    "appStoreId": "6778637193",
-    "name": "Booklip — eBook Reader",
-    "oldVersion": "1.5.7",
-    "newVersion": "1.5.8",
-    "dateDetected": "2026-12-02",
-    "status": "reverified",
-    "date": "2026-12-02"
+    "date": "2026-12-09"
   },
   {
     "appStoreId": "6781108538",
     "name": "LiBook: EPUB, TXT, PDF Reader",
-    "oldVersion": "2.99",
-    "newVersion": "3.1",
-    "dateDetected": "2026-12-02",
+    "oldVersion": "3.1",
+    "newVersion": "3.2",
+    "dateDetected": "2026-12-09",
     "status": "reverified",
-    "date": "2026-12-02"
+    "date": "2026-12-09"
+  },
+  {
+    "appStoreId": "6812545779",
+    "name": "Marian — PDF Reader",
+    "oldVersion": "1.3",
+    "newVersion": "1.4",
+    "dateDetected": "2026-12-09",
+    "status": "reverified",
+    "date": "2026-12-09"
+  },
+  {
+    "appStoreId": "6815928041",
+    "name": "Tilde: RSS Reader",
+    "oldVersion": "1.4.1",
+    "newVersion": "1.5.0",
+    "dateDetected": "2026-12-09",
+    "status": "reverified",
+    "date": "2026-12-09"
+  },
+  {
+    "appStoreId": "6819285875",
+    "name": "Riff: RSS Reader",
+    "oldVersion": "1.2.0",
+    "newVersion": "1.3.0",
+    "dateDetected": "2026-12-09",
+    "status": "reverified",
+    "date": "2026-12-09"
+  },
+  {
+    "appStoreId": "6821582850",
+    "name": "Keryx: RSS Reader",
+    "oldVersion": "0.29.0",
+    "newVersion": "0.30.0",
+    "dateDetected": "2026-12-09",
+    "status": "reverified",
+    "date": "2026-12-09"
+  },
+  {
+    "appStoreId": "6824793764",
+    "name": "Yoly EPUB FB2 PDF DJVU Reader",
+    "oldVersion": "1.5.6",
+    "newVersion": "1.5.7",
+    "dateDetected": "2026-12-09",
+    "status": "reverified",
+    "date": "2026-12-09"
   },
   {
     "appStoreId": "6825104331",
     "name": "MyReader: PDF Reader & Notes",
-    "oldVersion": "1.0.2",
-    "newVersion": "1.0.3",
-    "dateDetected": "2026-12-02",
+    "oldVersion": "1.0.3",
+    "newVersion": "1.0.5",
+    "dateDetected": "2026-12-09",
     "status": "reverified",
-    "date": "2026-12-02"
+    "date": "2026-12-09"
   },
   {
     "appStoreId": "6825465964",
     "name": "Librique: Ebook Reader",
-    "oldVersion": "1.8",
-    "newVersion": "1.11",
-    "dateDetected": "2026-12-02",
+    "oldVersion": "1.11",
+    "newVersion": "1.13",
+    "dateDetected": "2026-12-09",
     "status": "reverified",
-    "date": "2026-12-02"
+    "date": "2026-12-09"
   },
   {
-    "appStoreId": "6828213191",
-    "name": "The Reading Room – RSS Reader",
-    "oldVersion": "1.2.9",
-    "newVersion": "1.4.0",
-    "dateDetected": "2026-12-02",
-    "status": "flagged-traitor",
-    "date": "2026-12-02"
+    "appStoreId": "6757341452",
+    "name": "HeatMap: Habit Tracker",
+    "oldVersion": "1.2.7",
+    "newVersion": "1.3.0",
+    "dateDetected": "2026-12-09",
+    "status": "reverified",
+    "date": "2026-12-09"
   }
 ]
