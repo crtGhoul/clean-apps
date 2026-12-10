@@ -1,5 +1,125 @@
 [
   {
+    "name": "Snoozify: Sleep & White Noise",
+    "appStoreId": "6773485419",
+    "appStoreUrl": "https://apps.apple.com/us/app/snoozify-sleep-white-noise/id6773485419?uo=4",
+    "developer": "RETHVICK SRIRAM YUGENDRA BABU",
+    "category": "Health & Fitness",
+    "price": "Free",
+    "hasIAP": true,
+    "iapVerifiedDate": "2026-12-10",
+    "adsFree": true,
+    "adsCheckMethod": "listing+description",
+    "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/36/83/6f/36836f24-30b2-2f0a-d134-f78c840d5c11/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
+    "oneLine": "Fall asleep to rain, brown noise or a campfire — layer two ambient sounds, save your mix, fade-out sleep timer.",
+    "deal": {
+      "dateFound": "2026-12-10",
+      "offer": "FREE Snoozify Premium Lifetime (normally $199.99): upvote + comment on the dev's r/AppGiveaway post, download, leave an honest App Store review, then DM the dev for the lifetime unlock — the post says everyone who comments gets one. Fall asleep to rain, brown noise or a campfire — layer two ambient sounds, save your mix, fade-out sleep timer. 5.0 stars (2 ratings). Requires iOS 18.",
+      "expiry": "unknown (DM-the-dev giveaway, no stated limit — verify before grabbing)",
+      "source": "https://www.reddit.com/r/AppGiveaway/comments/1yhfhlq/ios_19999_free_lifetime_snoozify_sleep_sounds/",
+      "wasPrice": "$199.99",
+      "dealKind": "free-unlock",
+      "firstTimeFree": false,
+      "lastChecked": "2026-12-10"
+    }
+  },
+  {
+    "name": "Chair Yoga for Seniors: SitFit",
+    "appStoreId": "6741904178",
+    "appStoreUrl": "https://apps.apple.com/us/app/chair-yoga-for-seniors-sitfit/id6741904178?uo=4",
+    "developer": "BENEW TECH COMPANY LIMITED",
+    "category": "Health & Fitness",
+    "price": "Free",
+    "hasIAP": true,
+    "iapVerifiedDate": "2026-12-10",
+    "adsFree": true,
+    "adsCheckMethod": "listing+description",
+    "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/3a/96/ad/3a96adcb-da22-9ec1-ccbc-1a4360e033e6/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
+    "oneLine": "Gentle chair yoga for seniors — beginner-friendly seated exercises to stay active, flexible and pain-free at home.",
+    "deal": {
+      "dateFound": "2026-12-10",
+      "offer": "FREE SitFit Lifetime Premium (normally $99.99): enter code \"sitfit\" in the app — 24-hour offer, ends ~Dec 11, 1:26 AM CT. Gentle chair yoga for seniors — beginner-friendly seated exercises to stay active, improve flexibility and relieve pain at home. 4.1 stars (185 ratings). Requires iOS 15.6.",
+      "expiry": "Dec 11, 2026 ~1:26 AM CT (24h offer — verify before grabbing)",
+      "source": "https://www.reddit.com/r/AppGiveaway/comments/1yhcwlx/iosandroidchair_yoga99_free_lifetimepersonalized/",
+      "wasPrice": "$99.99",
+      "dealKind": "free-unlock",
+      "firstTimeFree": false,
+      "lastChecked": "2026-12-10"
+    }
+  },
+  {
+    "name": "Oasis: Sleep, Focus, Rest",
+    "appStoreId": "6751190869",
+    "appStoreUrl": "https://apps.apple.com/us/app/oasis-sleep-focus-rest/id6751190869?uo=4",
+    "developer": "Sebastian Reissmueller",
+    "category": "Health & Fitness",
+    "price": "Free",
+    "hasIAP": true,
+    "iapVerifiedDate": "2026-12-10",
+    "adsFree": true,
+    "adsCheckMethod": "listing+description",
+    "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/1d/3c/91/1d3c914c-cd40-3c5f-c129-9a4576afe593/AppIcon-0-0-1x_U007ephone-0-0-0-1-0-85-220.png/100x100bb.jpg",
+    "oneLine": "Pick a session for sleep, focus or rest and let calming soundscapes do the rest — recharge anytime, anywhere.",
+    "deal": {
+      "dateFound": "2026-12-10",
+      "offer": "FREE Oasis+ Lifetime (normally $29.99): first 100 people — comment + upvote on the dev's r/AppGiveaway post and the dev DMs you a code to redeem in Settings. Pick a session for sleep, focus or rest and let calming soundscapes do the rest. 5.0 stars (34 ratings). Requires iOS 18.",
+      "expiry": "unknown (first-100 limit — verify before grabbing)",
+      "source": "https://www.reddit.com/r/AppGiveaway/comments/1yhjan9/ios_2999_lifetime_free_oasis_sleep_focus_rest/",
+      "wasPrice": "$29.99",
+      "dealKind": "free-unlock",
+      "firstTimeFree": false,
+      "lastChecked": "2026-12-10"
+    }
+  },
+  {
+    "name": "Faultline - Defect Records",
+    "appStoreId": "6785020231",
+    "appStoreUrl": "https://apps.apple.com/us/app/faultline-defect-records/id6785020231?uo=4",
+    "developer": "慧慧 高",
+    "category": "Lifestyle",
+    "price": "Free",
+    "hasIAP": true,
+    "iapVerifiedDate": "2026-12-10",
+    "adsFree": true,
+    "adsCheckMethod": "listing+description",
+    "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ac/3c/12/ac3c12d2-ad67-2b42-de33-c359718026fe/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.jpg",
+    "oneLine": "Helps Australian homeowners organise building-defect records — dated photos, timelines and a Scott Schedule for your builder.",
+    "deal": {
+      "dateFound": "2026-12-10",
+      "offer": "FREE Pro Lifetime (normally A$22.99): in-app $0.00 Lifetime purchase, no code needed — 72-hour window to ~Dec 12, 10:33 PM CT, all 175 countries. Helps Australian homeowners organise building-defect records — dated photos, timelines and a Scott Schedule for your builder. No ratings yet — brand-new. Requires iOS 17.",
+      "expiry": "Dec 12, 2026 ~10:33 PM CT (72h window — verify before grabbing)",
+      "source": "https://www.reddit.com/r/AppGiveaway/comments/1yha0zf/ios_a2299_free_lifetime_faultline_log_building/",
+      "wasPrice": "A$22.99",
+      "dealKind": "free-unlock",
+      "firstTimeFree": false,
+      "lastChecked": "2026-12-10"
+    }
+  },
+  {
+    "name": "Chess Folk: Offline & Online",
+    "appStoreId": "6835746452",
+    "appStoreUrl": "https://apps.apple.com/us/app/chess-folk-offline-online/id6835746452?uo=4",
+    "developer": "Space 64 LLC",
+    "category": "Games",
+    "price": "Free",
+    "hasIAP": true,
+    "iapVerifiedDate": "2026-12-10",
+    "adsFree": true,
+    "adsCheckMethod": "listing+description",
+    "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0a/07/d5/0a07d5c4-b5af-1e84-436b-8d1fc34f5440/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
+    "oneLine": "Offline chess, online play, guided practice and game analysis — 300+ fictional rivals, at your own pace.",
+    "deal": {
+      "dateFound": "2026-12-10",
+      "offer": "FREE Chess Folk Premium (normally $9.99): in-app $0.00 premium, no code needed — free until Sunday, Dec 13, 2026. Offline chess, online play, guided practice and game analysis — 300+ fictional computer opponents. 5.0 stars (2 ratings). Requires iOS 15.",
+      "expiry": "Dec 13, 2026 (free until Sunday — verify before grabbing)",
+      "source": "https://www.reddit.com/r/AppGiveaway/comments/1yh9jad/ios_999_free_lifetime_chess_folk_offline_chess/",
+      "wasPrice": "$9.99",
+      "dealKind": "free-unlock",
+      "firstTimeFree": false,
+      "lastChecked": "2026-12-10"
+    }
+  },
+  {
     "name": "Nod: Sleep Sounds, Brown Noise",
     "appStoreId": "6818187290",
     "appStoreUrl": "https://apps.apple.com/us/app/nod-sleep-sounds-brown-noise/id6818187290?uo=4",
@@ -24,30 +144,6 @@
     }
   },
   {
-    "name": "Horaly: Planetary Hours",
-    "appStoreId": "6760537574",
-    "appStoreUrl": "https://apps.apple.com/us/app/horaly-planetary-hours/id6760537574?uo=4",
-    "developer": "Huy Nguyen",
-    "category": "Lifestyle",
-    "price": "Free",
-    "hasIAP": true,
-    "iapVerifiedDate": "2026-12-09",
-    "adsFree": true,
-    "adsCheckMethod": "listing+description",
-    "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/83/e8/9d/83e89dc1-fb93-1b27-553f-72a5aebe2945/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
-    "oneLine": "Daily companion for traditional astrology timing — planetary hours, day ruler and moon phase, calculated live for your location.",
-    "deal": {
-      "dateFound": "2026-12-09",
-      "offer": "FREE Horaly Pro Lifetime (normally $34.99): first 100 people — upvote + comment on the dev's r/AppGiveaway post and DM 'Horaly', the OP replies with a claim link. Planetary hours, day ruler and moon phase, calculated live for your location. 3.0 stars (2 ratings). Requires iOS 17.",
-      "expiry": "unknown (first-100 limit — verify before grabbing)",
-      "source": "https://www.reddit.com/r/AppGiveaway/comments/1ygpjvv/iosipadoswatchos_3499_lifetime_free_horaly/",
-      "wasPrice": "$34.99",
-      "dealKind": "free-unlock",
-      "firstTimeFree": false,
-      "lastChecked": "2026-12-09"
-    }
-  },
-  {
     "name": "NoteCard +: Quick Notes",
     "appStoreId": "6815500451",
     "appStoreUrl": "https://apps.apple.com/us/app/notecard-quick-notes/id6815500451?uo=4",
@@ -62,37 +158,13 @@
     "oneLine": "Give your thoughts a little light — quick notes with bold text, highlights, lists and checklists, no ads, no data collected.",
     "deal": {
       "dateFound": "2026-12-09",
-      "offer": "FREE NoteCard + Pro Lifetime (normally $6.99): comment on the dev's r/AppGiveaway post and the OP shares redemption instructions while supplies last. 24-hour offer, closes ~Dec 10, 7:12 AM CT. Quick notes with bold text, highlights, lists and checklists. No ads, collects no data. 4.2 stars (5 ratings). Requires iOS 17.",
-      "expiry": "Dec 10, 2026 ~7:12 AM CT (24h offer — verify before grabbing)",
+      "offer": "FREE NoteCard + Pro Lifetime (normally $6.99): comment on the dev's r/AppGiveaway post and the OP shares redemption instructions while supplies last. 24-hour offer, closes ~Dec 10, 7:12 AM CT — but the OP was still sending DMs at 8:10 AM Dec 10, so it may still work, verify before grabbing. Quick notes with bold text, highlights, lists and checklists. No ads, collects no data. 4.2 stars (5 ratings). Requires iOS 17.",
+      "expiry": "Dec 10, 2026 ~7:12 AM CT (24h offer — OP still sending DMs after that time, verify before grabbing)",
       "source": "https://www.reddit.com/r/AppGiveaway/comments/1ygpq0c/ios_699_free_lifetime_notecard_capture_thoughts/",
       "wasPrice": "$6.99",
       "dealKind": "free-unlock",
       "firstTimeFree": false,
-      "lastChecked": "2026-12-09"
-    }
-  },
-  {
-    "name": "Daily Step Challenge: Peakaday",
-    "appStoreId": "6831527108",
-    "appStoreUrl": "https://apps.apple.com/us/app/daily-step-challenge-peakaday/id6831527108?uo=4",
-    "developer": "udictio LLC",
-    "category": "Health & Fitness",
-    "price": "Free",
-    "hasIAP": true,
-    "iapVerifiedDate": "2026-12-09",
-    "adsFree": true,
-    "adsCheckMethod": "listing+description",
-    "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0d/9d/0b/0d9d0bf1-4252-2c79-8985-ca2c0247596b/Peakaday-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.jpg",
-    "oneLine": "Every day one famous place to walk — your steps take you to the top of the Matterhorn, Mount Fuji or the Great Wall, with real photos and routes.",
-    "deal": {
-      "dateFound": "2026-12-09",
-      "offer": "FREE Peakaday Lifetime (normally $69.99): first 1,000 people — upvote + comment on the dev's r/AppGiveaway post and the OP messages a redeem link. Every day one famous place to walk — your steps take you to the top, with real photos and routes drawn hut by hut. 5.0 stars (4 ratings). Requires iOS 26.",
-      "expiry": "unknown (first-1000 limit — verify before grabbing)",
-      "source": "https://www.reddit.com/r/AppGiveaway/comments/1yg5au9/ios_6999_free_lifetime_peakaday_your_daily_steps/",
-      "wasPrice": "$69.99",
-      "dealKind": "free-unlock",
-      "firstTimeFree": false,
-      "lastChecked": "2026-12-09"
+      "lastChecked": "2026-12-10"
     }
   },
   {
@@ -216,30 +288,6 @@
     }
   },
   {
-    "name": "Platforms – Live Train Tracker",
-    "appStoreId": "6827354770",
-    "appStoreUrl": "https://apps.apple.com/us/app/platforms-live-train-tracker/id6827354770?uo=4",
-    "developer": "Martin Le Cue",
-    "category": "Travel",
-    "price": "Free",
-    "hasIAP": true,
-    "iapVerifiedDate": "2026-12-08",
-    "adsFree": true,
-    "adsCheckMethod": "listing+description",
-    "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/31/22/70/31227081-a243-6bd9-4a80-7e79eddcfc48/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.jpg",
-    "oneLine": "Live train tracker in 22 countries — likely platform before the board, Lock Screen countdown, delay alerts, compensation help, no ads, no tracking.",
-    "deal": {
-      "dateFound": "2026-12-08",
-      "offer": "FREE Platforms Premium Lifetime (normally $49.99 on the US listing): grab a free promo code on promies — 152 of 400 claimed, ~4,328 hours left. Live train tracking in 22 countries — likely platform before the board, Lock Screen countdown, delay alerts, compensation help. No ads, no tracking. No ratings yet — brand-new. Requires iOS 26.",
-      "expiry": "unknown (code batch, 152 of 400 claimed, ~4,328 hours left on promies — verify before grabbing)",
-      "source": "https://www.promies.net/promotions?platform=ios",
-      "wasPrice": "$49.99",
-      "dealKind": "free-unlock",
-      "firstTimeFree": false,
-      "lastChecked": "2026-12-09"
-    }
-  },
-  {
     "name": "Breathing Timer: BreathMAX",
     "appStoreId": "6761785249",
     "appStoreUrl": "https://apps.apple.com/us/app/id6761785249?uo=4",
@@ -254,13 +302,13 @@
     "oneLine": "Breathing exercises you'll actually look forward to — animated breathing circle, box breathing and calm-down sessions.",
     "deal": {
       "dateFound": "2026-12-07",
-      "offer": "FREE BreathMAX Lifetime Premium (normally $39.99): redeem public App Store offer code BREATHMAXLIFETIME — 48-hour offer from Dec 6, ended ~Dec 8, 2026. Breathing exercises with an animated circle — box breathing, calm-down sessions, no account. 5.0 stars (1 rating). Note: the 48-hour window has passed and no expiry confirmation was found on the post — may be exhausted, verify before grabbing.",
+      "offer": "FREE BreathMAX Lifetime Premium (normally $39.99): redeem public App Store offer code BREATHMAXLIFETIME — 48-hour offer from Dec 6, ended ~Dec 8, 2026. Breathing exercises with an animated circle — box breathing, calm-down sessions, no account. 5.0 stars (1 rating). Note: the 48-hour window has passed and no expiry confirmation or failure reports were found on the post as of Dec 10 — may be exhausted, verify before grabbing.",
       "expiry": "Dec 8, 2026 ~1:39 PM CT (48h offer from Dec 6 — verify before grabbing)",
       "source": "https://www.reddit.com/r/ooapps/comments/1yerxff/limitedtime_free_apps_12062026/",
       "wasPrice": "$39.99",
       "dealKind": "free-unlock",
       "firstTimeFree": false,
-      "lastChecked": "2026-12-09"
+      "lastChecked": "2026-12-10"
     }
   },
   {
@@ -308,7 +356,7 @@
       "wasPrice": "$14.99",
       "dealKind": "free-unlock",
       "firstTimeFree": false,
-      "lastChecked": "2026-12-07"
+      "lastChecked": "2026-12-10"
     }
   },
   {
@@ -446,13 +494,13 @@
     "oneLine": "Find and hide private info in screenshots before sharing — on-device redaction, annotation and metadata removal, no ads, no account.",
     "deal": {
       "dateFound": "2026-12-05",
-      "offer": "FREE Maskable Pro Lifetime (normally $3.99): grab a free promo code on promies — 39 of 200 claimed, 570 hours left. Find and hide private info in screenshots before sharing — automatic redaction of phone numbers, emails, IDs and faces, annotation tools, metadata removal, all on-device. No ads, no account, no tracking. 4.4 stars (10 ratings). Requires iOS 16.",
+      "offer": "FREE Maskable Pro Lifetime (normally $3.99): grab a free promo code on promies — 39 of 200 codes left, 546 hours left. Find and hide private info in screenshots before sharing — automatic redaction of phone numbers, emails, IDs and faces, annotation tools, metadata removal, all on-device. No ads, no account, no tracking. 4.4 stars (10 ratings). Requires iOS 16.",
       "expiry": "unknown (code batch, ~570 hours left on promies — verify before grabbing)",
       "source": "https://www.promies.net/promotions?platform=ios",
       "wasPrice": "$3.99",
       "dealKind": "free-unlock",
       "firstTimeFree": false,
-      "lastChecked": "2026-12-09"
+      "lastChecked": "2026-12-10"
     }
   },
   {
@@ -600,30 +648,6 @@
     }
   },
   {
-    "name": "Notchet: Clipboard Manager",
-    "appStoreId": "6821904286",
-    "appStoreUrl": "https://apps.apple.com/us/app/notchet-clipboard-manager/id6821904286?uo=4",
-    "developer": "Aqib Javed",
-    "category": "Utilities",
-    "price": "Free",
-    "hasIAP": true,
-    "iapVerifiedDate": "2026-12-04",
-    "adsFree": true,
-    "adsCheckMethod": "listing+description",
-    "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/55/60/33/55603300-7dc5-2e50-31d2-da3102fa836a/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.jpg",
-    "oneLine": "Clipboard manager that keeps everything you copy as searchable cards, with a keyboard to type them in any app — no account, no ads.",
-    "deal": {
-      "dateFound": "2026-12-04",
-      "offer": "FREE Notchet Lifetime (normally $9.99): grab a free promo code on promies — promies currently shows no codes available, may be exhausted — verify before grabbing. Clipboard manager that keeps everything you copy as searchable cards — text, links, pictures, files — with a keyboard to type them in any app, on-device OCR and iCloud sync. No account, no ads, no tracking. 4.3 stars (6 ratings).",
-      "expiry": "unknown (code batch, ~189 hours left on promies — verify before grabbing)",
-      "source": "https://www.promies.net/promotions?platform=ios",
-      "wasPrice": "$9.99",
-      "dealKind": "free-unlock",
-      "firstTimeFree": false,
-      "lastChecked": "2026-12-09"
-    }
-  },
-  {
     "name": "William Tale",
     "appStoreId": "371985527",
     "appStoreUrl": "https://apps.apple.com/us/app/william-tale/id371985527?uo=4",
@@ -645,30 +669,6 @@
       "dealKind": "gone-free",
       "firstTimeFree": true,
       "lastChecked": "2026-12-07"
-    }
-  },
-  {
-    "name": "Convo1",
-    "appStoreId": "6801723067",
-    "appStoreUrl": "https://apps.apple.com/us/app/convo1/id6801723067?uo=4",
-    "developer": "Robert Laramee",
-    "category": "Productivity",
-    "price": "Free",
-    "hasIAP": true,
-    "iapVerifiedDate": "2026-12-04",
-    "adsFree": true,
-    "adsCheckMethod": "listing+description",
-    "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7e/1f/b4/7e1fb4b8-d1f7-8fa5-a9a7-ca53a61a17a8/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/100x100bb.jpg",
-    "oneLine": "Text yourself notes, links, photos and to-dos in one private thread — tags, task board, shopping list, no account, no ads.",
-    "deal": {
-      "dateFound": "2026-12-04",
-      "offer": "FREE Convo1 Unlimited (normally $1.99): grab a free promo code on promies — promies currently shows no codes available, may be exhausted — verify before grabbing. Text yourself notes, links, photos and to-dos in one private thread — tags, task board, shopping list, reminders from plain text. No account, no ads, collects no data. 5.0 stars (5 ratings). Requires iOS 27.",
-      "expiry": "unknown (code batch, ~581 hours left on promies — verify before grabbing)",
-      "source": "https://www.promies.net/promotions?platform=ios",
-      "wasPrice": "$1.99",
-      "dealKind": "free-unlock",
-      "firstTimeFree": false,
-      "lastChecked": "2026-12-09"
     }
   },
   {
@@ -734,13 +734,13 @@
     "oneLine": "To-do app built on the Eisenhower Matrix — sort every task by importance and urgency into four quadrants, so you always know what to do first.",
     "deal": {
       "dateFound": "2026-12-03",
-      "offer": "FREE Full Unlock (normally $6.99): grab a free promo code on promies — 192 of 500 claimed, 580 hours left. Eisenhower Matrix to-do — sort every task by importance and urgency, stats and streaks, Shortcuts support. No ads, no tracking, no account, your tasks stay on your device. 4.5 stars (2 ratings). Note: not seen in today's promies listing — may be exhausted, verify before grabbing.",
+      "offer": "FREE Full Unlock (normally $6.99): grab a free promo code on promies — 185 of 500 codes left, 508 hours left. Eisenhower Matrix to-do — sort every task by importance and urgency, stats and streaks, Shortcuts support. No ads, no tracking, no account, your tasks stay on your device. 4.5 stars (2 ratings).",
       "expiry": "unknown (code batch, ~580 hours left on promies — verify before grabbing)",
       "source": "https://www.promies.net/promotions?platform=ios",
       "wasPrice": "$6.99",
       "dealKind": "free-unlock",
       "firstTimeFree": false,
-      "lastChecked": "2026-12-09"
+      "lastChecked": "2026-12-10"
     }
   },
   {
@@ -758,13 +758,13 @@
     "oneLine": "Turns your iPhone or iPad into a quiet, elegant desk clock — fullscreen, nothing but the clock face, born for the desk and the nightstand.",
     "deal": {
       "dateFound": "2026-12-03",
-      "offer": "FREE Lifetime Access (normally $6.99): grab a free promo code on promies — 374 of 1,000 claimed (code ZEROCLOCK202612P1). Turns your iPhone or iPad into a quiet, elegant desk clock — 20+ exquisite dials, dark theme for 3 a.m., keep-screen-on. No ads, no account. No ratings yet — brand-new. Note: not seen in today's promies listing — may be exhausted, verify before grabbing.",
+      "offer": "FREE Lifetime Access (normally $6.99): grab a free promo code on promies — 361 of 1,000 codes left, 508 hours left. Turns your iPhone or iPad into a quiet, elegant desk clock — 20+ exquisite dials, dark theme for 3 a.m., keep-screen-on. No ads, no account. No ratings yet — brand-new.",
       "expiry": "unknown (code batch, ~580 hours left on promies — verify before grabbing)",
       "source": "https://www.promies.net/promotions?platform=ios",
       "wasPrice": "$6.99",
       "dealKind": "free-unlock",
       "firstTimeFree": false,
-      "lastChecked": "2026-12-09"
+      "lastChecked": "2026-12-10"
     }
   },
   {
@@ -782,13 +782,13 @@
     "oneLine": "40+ classic and original logic puzzles in one app — Sudoku, Nonogram, Bridges, Flood and more, all offline with no ads.",
     "deal": {
       "dateFound": "2026-12-03",
-      "offer": "FREE Lifetime Unlock (normally $6.99): grab a free promo code on promies — 256 of 500 claimed, 499 hours left — may be gone, verify before grabbing. 40+ offline logic puzzles in one app — Sudoku, Nonogram, Bridges, Flood and more. No ads, no tracking, no account. No ratings yet — brand-new.",
+      "offer": "FREE Lifetime Unlock (normally $6.99): grab a free promo code on promies — 210 of 500 codes left, 475 hours left. 40+ offline logic puzzles in one app — Sudoku, Nonogram, Bridges, Flood and more. No ads, no tracking, no account. No ratings yet — brand-new.",
       "expiry": "unknown (code batch, ~499 hours left on promies — verify before grabbing)",
       "source": "https://www.promies.net/promotions?platform=ios",
       "wasPrice": "$6.99",
       "dealKind": "free-unlock",
       "firstTimeFree": false,
-      "lastChecked": "2026-12-09"
+      "lastChecked": "2026-12-10"
     }
   },
   {
@@ -830,13 +830,13 @@
     "oneLine": "Shoot film on six retro cameras — load a roll, wait a day for the lab, then open the envelope of prints.",
     "deal": {
       "dateFound": "2026-12-03",
-      "offer": "FREE Unlock All for life (normally $4.99): grab a free promo code on promies — 9,480 of 11,500 claimed. Six retro film cameras — a 1950s folding Bellows, twin-lens Reflex, light-leaking plastic 120, 35mm compact, disposable and instant-print Phold-75 — shoot a roll, wait a day for the lab, then open your prints. 4.0 stars (2 ratings). Requires iOS 26. Note: the $4.99 'Unlock all' IAP is still listed at $4.99 — verify the free unlock in-app before grabbing.",
+      "offer": "FREE Unlock All for life (normally $4.99): grab a free promo code on promies — 9,351 of 11,500 codes left, ~4,135 hours left. Six retro film cameras — a 1950s folding Bellows, twin-lens Reflex, light-leaking plastic 120, 35mm compact, disposable and instant-print Phold-75 — shoot a roll, wait a day for the lab, then open your prints. 4.0 stars (2 ratings). Requires iOS 26. Note: the $4.99 'Unlock all' IAP is still listed at $4.99 — verify the free unlock in-app before grabbing.",
       "expiry": "unknown (gone-free price drop — verify before grabbing)",
       "source": "@freegames",
       "wasPrice": "$4.99",
       "dealKind": "gone-free",
       "firstTimeFree": false,
-      "lastChecked": "2026-12-06"
+      "lastChecked": "2026-12-10"
     }
   },
   {
@@ -912,54 +912,6 @@
     }
   },
   {
-    "name": "Stickle: Sticker Vlog Maker",
-    "appStoreId": "6819580668",
-    "appStoreUrl": "https://apps.apple.com/app/id6819580668?uo=4",
-    "developer": "YUMI KANG",
-    "category": "Photo & Video",
-    "price": "Free",
-    "hasIAP": true,
-    "iapVerifiedDate": "2026-12-02",
-    "adsFree": true,
-    "adsCheckMethod": "listing+description",
-    "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/32/14/ac/3214acbf-11c9-d206-52b4-168a40000ce7/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
-    "oneLine": "Stickle lets you pick photos and clips, add stickers and a few words, and turn them into one vertical video with a single tap.",
-    "deal": {
-      "dateFound": "2026-12-02",
-      "offer": "FREE Lifetime unlock (normally $9.99): grab a free promo code on promies — promies currently shows no codes available, may be exhausted — verify before grabbing. Turn photos and clips into a vertical sticker vlog with one tap. No ratings yet — brand-new. No server, no account, developer collects no data.",
-      "expiry": "unknown (fresh code batch — verify before grabbing)",
-      "source": "https://www.promies.net/promotions?platform=ios",
-      "wasPrice": "$9.99",
-      "dealKind": "free-unlock",
-      "firstTimeFree": false,
-      "lastChecked": "2026-12-09"
-    }
-  },
-  {
-    "name": "Sudoku Book: Hints Explained",
-    "appStoreId": "6834975279",
-    "appStoreUrl": "https://apps.apple.com/app/id6834975279?uo=4",
-    "developer": "炜彬 范",
-    "category": "Games",
-    "price": "Free",
-    "hasIAP": true,
-    "iapVerifiedDate": "2026-12-02",
-    "adsFree": true,
-    "adsCheckMethod": "listing+description",
-    "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/de/bf/4a/debf4a83-56bb-3d03-2308-315bf22c3bb6/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
-    "oneLine": "Sudoku Book is a digital puzzle book with 40,000 puzzles, from Beginner to Expert. Pick a puzzle and solve at your own pace.",
-    "deal": {
-      "dateFound": "2026-12-02",
-      "offer": "FREE Sudoku Pro lifetime (normally $3.99): grab a free promo code on promies — promies currently shows no codes available, may be exhausted — verify before grabbing. 40,000 puzzles with step-by-step hints that explain why the next move works. Fully offline, no ads or subscriptions. 5.0 stars (1 rating).",
-      "expiry": "unknown (fresh code batch — verify before grabbing)",
-      "source": "https://www.promies.net/promotions?platform=ios",
-      "wasPrice": "$3.99",
-      "dealKind": "free-unlock",
-      "firstTimeFree": false,
-      "lastChecked": "2026-12-09"
-    }
-  },
-  {
     "name": "Corto: Geography Map Game",
     "appStoreId": "6786200231",
     "appStoreUrl": "https://apps.apple.com/app/id6786200231?uo=4",
@@ -974,13 +926,13 @@
     "oneLine": "Corto puts your geography knowledge on the clock.",
     "deal": {
       "dateFound": "2026-12-02",
-      "offer": "FREE Unlock All Quizzes for life (normally $5.99): grab a free promo code on promies — 231 of 1,000 claimed, 575 hours left. All 177 geography quizzes, no subscriptions, no ads. Needs iOS 26.4 or later. 3.0 stars (2 ratings). Note: not seen in today's promies listing — may be exhausted, verify before grabbing.",
+      "offer": "FREE Unlock All Quizzes for life (normally $5.99): grab a free promo code on promies — 223 of 1,000 codes left, 503 hours left (a separate $1.99 discount batch also exists on promies — the free batch is the one to grab). All 177 geography quizzes, no subscriptions, no ads. Needs iOS 26.4 or later. 3.0 stars (2 ratings).",
       "expiry": "unknown (code batch — verify before grabbing)",
       "source": "https://www.promies.net/promotions?platform=ios",
       "wasPrice": "$5.99",
       "dealKind": "free-unlock",
       "firstTimeFree": false,
-      "lastChecked": "2026-12-09"
+      "lastChecked": "2026-12-10"
     }
   },
   {
@@ -1095,12 +1047,12 @@
     "deal": {
       "dateFound": "2026-12-01",
       "offer": "FREE Nocala One-Time Purchase (normally $39.99): redeem public App Store offer code NOCALAFREE — free with code until Dec 6 (post body says Dec 31). Plans your whole evening back from your wake-up time — caffeine cutoff, dinner, lights and screens, with gentle reminders. Works offline, no account. 5.0 stars (1 rating).",
-      "expiry": "Dec 6, 2026 (post title; body says Dec 31, 2026 — verify before grabbing)",
+      "expiry": "Dec 31, 2026 (per the dev's post body — the title said Dec 6; verify before grabbing)",
       "source": "https://www.reddit.com/r/ooapps/comments/1y8okqq/ios_nocala_bedtime_sleep_coach_onetime_purchase/",
       "wasPrice": "$39.99",
       "dealKind": "free-unlock",
       "firstTimeFree": false,
-      "lastChecked": "2026-12-09"
+      "lastChecked": "2026-12-10"
     }
   },
   {
@@ -1190,13 +1142,13 @@
     "oneLine": "Collect what makes you happy — cafés, books, walks and plans — then set gentle intentions to make more time for them.",
     "deal": {
       "dateFound": "2026-11-29",
-      "offer": "FREE Unlimited Lifetime (normally $12.00): comment on the dev's r/AppGiveaway post and they'll send you a link — limited number, and the dev hit a messaging limit so codes are going out through tomorrow; may be exhausted — verify before grabbing. Collect cafés, books, walks and plans, set gentle intentions, no account, your vault lives on your device. No ratings yet — brand-new.",
+      "offer": "FREE Unlimited Lifetime (normally $12.00): comment on the dev's r/AppGiveaway post and they'll send you a link — limited number, and the dev hit a messaging limit so codes are going out through tomorrow; people are still asking Dec 10 with no OP reply, so it may be exhausted — verify before grabbing. Collect cafés, books, walks and plans, set gentle intentions, no account, your vault lives on your device. No ratings yet — brand-new.",
       "expiry": "unknown (limited number - dev was sending codes through Nov 30, verify before grabbing)",
       "source": "https://www.reddit.com/r/AppGiveaway/comments/1y87899/ios_12_free_lifetime_unlimited_happiness_vault/",
       "wasPrice": "$12.00",
       "dealKind": "free-unlock",
       "firstTimeFree": false,
-      "lastChecked": "2026-12-09"
+      "lastChecked": "2026-12-10"
     }
   },
   {
@@ -1446,21 +1398,21 @@
     "developer": "Shanghai Paitui Technology Co., Ltd.",
     "category": "Productivity",
     "price": "Free",
-    "hasIAP": false,
-    "iapVerifiedDate": "2026-11-22",
+    "hasIAP": true,
+    "iapVerifiedDate": "2026-12-10",
     "adsFree": true,
     "adsCheckMethod": "listing",
     "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/73/0e/ca/730eca72-9f8e-0fba-6959-0c08d9eda975/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.jpg",
     "oneLine": "To-dos, calendar and priorities together — interactive widgets, Apple Reminders and Apple Watch.",
     "deal": {
       "dateFound": "2026-11-22",
-      "offer": "Full app FREE (was $0.99): to-do lists, calendar and priorities in one place — interactive home-screen widgets, Apple Reminders integration and Apple Watch support. 5.0 stars (23 ratings). No in-app purchases, collects no data.",
+      "offer": "Full app FREE (was $0.99): to-do lists, calendar and priorities in one place — interactive home-screen widgets, Apple Reminders integration and Apple Watch support. 5.0 stars (23 ratings). Note: SimpleToDo PRO Annual ($3.99/year) is an optional upgrade. Collects no data.",
       "expiry": "unknown (gone-free price drop — verify before grabbing)",
       "source": "https://360-reader.com/paid-iphone-apps-gone-free/",
       "wasPrice": "$0.99",
       "dealKind": "gone-free",
       "firstTimeFree": true,
-      "lastChecked": "2026-11-22"
+      "lastChecked": "2026-12-10"
     }
   },
   {
@@ -3542,30 +3494,6 @@
       "expiry": "unknown (gone-free price drop — verify before grabbing)",
       "source": "https://360-reader.com/paid-iphone-apps-gone-free/",
       "wasPrice": "$1.99",
-      "dealKind": "gone-free",
-      "firstTimeFree": true
-    }
-  },
-  {
-    "name": "4-7-8 Breathe: Focus & Calm",
-    "appStoreId": "6749908822",
-    "appStoreUrl": "https://apps.apple.com/us/app/4-7-8-breathe-focus-calm/id6749908822",
-    "developer": "Arun George",
-    "category": "Health & Fitness",
-    "price": "Free",
-    "hasIAP": false,
-    "iapVerifiedDate": "2026-11-07",
-    "adsTier": null,
-    "adsFree": true,
-    "adsCheckMethod": "listing",
-    "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a2/1d/a9/a21da933-1c5b-7511-782e-e94f16353099/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
-    "oneLine": "One-minute guided 4-7-8 breathing timer with visual guidance, haptics and a progress calendar — no in-app purchases on the live listing.",
-    "deal": {
-      "dateFound": "2026-11-07",
-      "offer": "Full app FREE (was $0.99): guided 4-7-8 breathing sessions (inhale 4, hold 7, exhale 8) with visual guidance, haptics, dark mode and a progress calendar. 5.0 stars (3 ratings). No in-app purchases on the live listing.",
-      "expiry": "unknown (gone-free price drop — verify before grabbing)",
-      "source": "https://360-reader.com/paid-iphone-apps-gone-free/",
-      "wasPrice": "$0.99",
       "dealKind": "gone-free",
       "firstTimeFree": true
     }
