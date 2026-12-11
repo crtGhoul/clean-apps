@@ -1,5 +1,125 @@
 [
   {
+    "name": "Unplug: App Blocker & Focus",
+    "appStoreId": "6758022427",
+    "appStoreUrl": "https://apps.apple.com/us/app/unplug-app-blocker-focus/id6758022427?uo=4",
+    "developer": "17 Works LLC",
+    "category": "Productivity",
+    "price": "Free",
+    "hasIAP": true,
+    "iapVerifiedDate": "2026-12-11",
+    "adsFree": true,
+    "adsCheckMethod": "listing+description",
+    "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/89/27/6a/89276a0f-34d2-292c-4412-9314d9707390/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.jpg",
+    "oneLine": "Tap an NFC tag to block distracting apps with Screen Time, tap again to unblock — no account, no data collected.",
+    "deal": {
+      "dateFound": "2026-12-11",
+      "offer": "FREE Unplug Pro Lifetime (normally $14.99): the lifetime purchase is showing $0.00 on the US listing right now — grab it in-app before it goes back up. Tap any NFC tag/sticker to turn app blocking on, tap again to turn it off. No ads, collects no data. Requires iOS 18.6 and an NFC tag.",
+      "expiry": "unknown ($0 lifetime IAP — verify before grabbing)",
+      "source": "https://grovetab.com/deals/2026-12-11",
+      "wasPrice": "$14.99",
+      "dealKind": "free-unlock",
+      "firstTimeFree": false,
+      "lastChecked": "2026-12-11"
+    }
+  },
+  {
+    "name": "Mindful Coffee: Caffeine App",
+    "appStoreId": "6742878005",
+    "appStoreUrl": "https://apps.apple.com/us/app/mindful-coffee-caffeine-app/id6742878005?uo=4",
+    "developer": "Alexander Loth",
+    "category": "Health & Fitness",
+    "price": "Free",
+    "hasIAP": true,
+    "iapVerifiedDate": "2026-12-11",
+    "adsFree": true,
+    "adsCheckMethod": "listing+description",
+    "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/de/0e/81/de0e819d-634a-e36c-61fd-da8b49f5ed8f/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/100x100bb.jpg",
+    "oneLine": "Live caffeine curve so you know when you're ready for sleep — brew journal, widgets, Apple Health, no ads, no tracking.",
+    "deal": {
+      "dateFound": "2026-12-11",
+      "offer": "FREE Mindful Coffee Pro (Lifetime normally $39.99): enter code GOETHE2027 in Settings > Organization Access — no card, no auto-renew. Redeemable until Jan 3, 2027; whether Pro stays forever after that date isn't stated, verify in-app. Live caffeine curve, brew journal, sleep insights. No ads, no tracking, data not collected. 4.0 stars (4 ratings). Requires iOS 17.",
+      "expiry": "Jan 3, 2027 (redeem-by — verify before grabbing)",
+      "source": "https://www.ozbargain.com.au/node/988453",
+      "wasPrice": "$39.99",
+      "dealKind": "free-unlock",
+      "firstTimeFree": false,
+      "lastChecked": "2026-12-11"
+    }
+  },
+  {
+    "name": "Drawing Pad: Draw & Create Art",
+    "appStoreId": "1323542126",
+    "appStoreUrl": "https://apps.apple.com/us/app/drawing-pad-draw-create-art/id1323542126?uo=4",
+    "developer": "Farida Afrose",
+    "category": "Productivity",
+    "price": "Free",
+    "hasIAP": true,
+    "iapVerifiedDate": "2026-12-11",
+    "adsFree": false,
+    "adsCheckMethod": "listing",
+    "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f9/87/68/f9876811-295b-4866-fa15-faf2492fa554/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
+    "oneLine": "Draw and paint with brushes, watercolor, layers and symmetry on iPhone and iPad.",
+    "deal": {
+      "dateFound": "2026-12-11",
+      "offer": "FREE Life Time Offer (showing $0.00 on the US listing): unlock premium brushes, more layers, shapes and text styles. 4.3 stars (443 ratings). Note: the listing carries an Advertising label and a separate $4.99 Remove Ads purchase, and it collects tracking data — grab the $0 lifetime, skip the rest. Requires iOS 15.",
+      "expiry": "unknown ($0 lifetime IAP — verify before grabbing)",
+      "source": "https://lazygadget.com/deals/drawing-pad-lifetime-upgrade-free-app-store/",
+      "wasPrice": null,
+      "dealKind": "free-unlock",
+      "firstTimeFree": false,
+      "lastChecked": "2026-12-11"
+    }
+  },
+  {
+    "name": "Hold the Front: Tower Defense",
+    "appStoreId": "6842032107",
+    "appStoreUrl": "https://apps.apple.com/us/app/hold-the-front-tower-defense/id6842032107?uo=4",
+    "developer": "JULIEN DUVAL",
+    "category": "Games",
+    "price": "Free",
+    "hasIAP": true,
+    "iapVerifiedDate": "2026-12-11",
+    "adsFree": true,
+    "adsCheckMethod": "listing+description",
+    "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/5e/a2/1c/5ea21c47-829f-6396-d74f-01bbf32a53cc/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
+    "oneLine": "Tower defense where you also drive the armoured vehicle — solo offline or 3-player online co-op, no ads.",
+    "deal": {
+      "dateFound": "2026-12-11",
+      "offer": "FREE full version (normally $2.99): launch offer with code LIGNE2026 — tap Redeem a code in-game, 5,000 codes until Dec 31, 2026. Unlocks all 6 fronts and 10 heroes (first front + 3 heroes are free). No ads, no subscription. Requires iOS 16.4.",
+      "expiry": "Dec 31, 2026 (5,000 codes — verify before grabbing)",
+      "source": "https://www.ozbargain.com.au/node/988538",
+      "wasPrice": "$2.99",
+      "dealKind": "free-unlock",
+      "firstTimeFree": false,
+      "lastChecked": "2026-12-11"
+    }
+  },
+  {
+    "name": "Alice Trapped in Wonderland",
+    "appStoreId": "673612506",
+    "appStoreUrl": "https://apps.apple.com/us/app/alice-trapped-in-wonderland/id673612506?uo=4",
+    "developer": "Homero Rojas",
+    "category": "Games",
+    "price": "Free",
+    "hasIAP": false,
+    "iapVerifiedDate": "2026-12-11",
+    "adsFree": true,
+    "adsCheckMethod": "listing+description",
+    "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/62/f9/04/62f90400-ac07-9dd0-9f45-538fc3b4d13c/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
+    "oneLine": "Classic point-and-click adventure — 150+ scenes, dozens of puzzles, no ads, no IAP, works offline.",
+    "deal": {
+      "dateFound": "2026-12-11",
+      "offer": "Full app FREE (was $2.99) until December 15: point-and-click Wonderland adventure, 150+ scenes across five acts, hint system, 8 languages. 4.3 stars (138 ratings). No ads, no in-app purchases, no internet required, collects no data. Requires iOS 15.",
+      "expiry": "Dec 15, 2026 (stated on listing — verify before grabbing)",
+      "source": "https://360-reader.com/paid-iphone-games-gone-free/",
+      "wasPrice": "$2.99",
+      "dealKind": "gone-free",
+      "firstTimeFree": true,
+      "lastChecked": "2026-12-11"
+    }
+  },
+  {
     "name": "Snoozify: Sleep & White Noise",
     "appStoreId": "6773485419",
     "appStoreUrl": "https://apps.apple.com/us/app/snoozify-sleep-white-noise/id6773485419?uo=4",
@@ -24,30 +144,6 @@
     }
   },
   {
-    "name": "Chair Yoga for Seniors: SitFit",
-    "appStoreId": "6741904178",
-    "appStoreUrl": "https://apps.apple.com/us/app/chair-yoga-for-seniors-sitfit/id6741904178?uo=4",
-    "developer": "BENEW TECH COMPANY LIMITED",
-    "category": "Health & Fitness",
-    "price": "Free",
-    "hasIAP": true,
-    "iapVerifiedDate": "2026-12-10",
-    "adsFree": true,
-    "adsCheckMethod": "listing+description",
-    "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/3a/96/ad/3a96adcb-da22-9ec1-ccbc-1a4360e033e6/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
-    "oneLine": "Gentle chair yoga for seniors — beginner-friendly seated exercises to stay active, flexible and pain-free at home.",
-    "deal": {
-      "dateFound": "2026-12-10",
-      "offer": "FREE SitFit Lifetime Premium (normally $99.99): enter code \"sitfit\" in the app — 24-hour offer, ends ~Dec 11, 1:26 AM CT. Gentle chair yoga for seniors — beginner-friendly seated exercises to stay active, improve flexibility and relieve pain at home. 4.1 stars (185 ratings). Requires iOS 15.6.",
-      "expiry": "Dec 11, 2026 ~1:26 AM CT (24h offer — verify before grabbing)",
-      "source": "https://www.reddit.com/r/AppGiveaway/comments/1yhcwlx/iosandroidchair_yoga99_free_lifetimepersonalized/",
-      "wasPrice": "$99.99",
-      "dealKind": "free-unlock",
-      "firstTimeFree": false,
-      "lastChecked": "2026-12-10"
-    }
-  },
-  {
     "name": "Oasis: Sleep, Focus, Rest",
     "appStoreId": "6751190869",
     "appStoreUrl": "https://apps.apple.com/us/app/oasis-sleep-focus-rest/id6751190869?uo=4",
@@ -62,13 +158,13 @@
     "oneLine": "Pick a session for sleep, focus or rest and let calming soundscapes do the rest — recharge anytime, anywhere.",
     "deal": {
       "dateFound": "2026-12-10",
-      "offer": "FREE Oasis+ Lifetime (normally $29.99): first 100 people — comment + upvote on the dev's r/AppGiveaway post and the dev DMs you a code to redeem in Settings. Pick a session for sleep, focus or rest and let calming soundscapes do the rest. 5.0 stars (34 ratings). Requires iOS 18.",
+      "offer": "FREE Oasis+ Lifetime (normally $29.99): first 100 people — comment + upvote on the dev's r/AppGiveaway post and the dev DMs you a code to redeem in Settings. Pick a session for sleep, focus or rest and let calming soundscapes do the rest. 5.0 stars (34 ratings). Requires iOS 18. First-100 limit from Dec 10 — may be exhausted, verify before grabbing.",
       "expiry": "unknown (first-100 limit — verify before grabbing)",
       "source": "https://www.reddit.com/r/AppGiveaway/comments/1yhjan9/ios_2999_lifetime_free_oasis_sleep_focus_rest/",
       "wasPrice": "$29.99",
       "dealKind": "free-unlock",
       "firstTimeFree": false,
-      "lastChecked": "2026-12-10"
+      "lastChecked": "2026-12-11"
     }
   },
   {
@@ -141,30 +237,6 @@
       "dealKind": "free-unlock",
       "firstTimeFree": false,
       "lastChecked": "2026-12-09"
-    }
-  },
-  {
-    "name": "NoteCard +: Quick Notes",
-    "appStoreId": "6815500451",
-    "appStoreUrl": "https://apps.apple.com/us/app/notecard-quick-notes/id6815500451?uo=4",
-    "developer": "亮 吴",
-    "category": "Utilities",
-    "price": "Free",
-    "hasIAP": true,
-    "iapVerifiedDate": "2026-12-09",
-    "adsFree": true,
-    "adsCheckMethod": "listing+description",
-    "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0e/6e/c4/0e6ec46b-055e-9597-3480-9be131b551db/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.jpg",
-    "oneLine": "Give your thoughts a little light — quick notes with bold text, highlights, lists and checklists, no ads, no data collected.",
-    "deal": {
-      "dateFound": "2026-12-09",
-      "offer": "FREE NoteCard + Pro Lifetime (normally $6.99): comment on the dev's r/AppGiveaway post and the OP shares redemption instructions while supplies last. 24-hour offer, closes ~Dec 10, 7:12 AM CT — but the OP was still sending DMs at 8:10 AM Dec 10, so it may still work, verify before grabbing. Quick notes with bold text, highlights, lists and checklists. No ads, collects no data. 4.2 stars (5 ratings). Requires iOS 17.",
-      "expiry": "Dec 10, 2026 ~7:12 AM CT (24h offer — OP still sending DMs after that time, verify before grabbing)",
-      "source": "https://www.reddit.com/r/AppGiveaway/comments/1ygpq0c/ios_699_free_lifetime_notecard_capture_thoughts/",
-      "wasPrice": "$6.99",
-      "dealKind": "free-unlock",
-      "firstTimeFree": false,
-      "lastChecked": "2026-12-10"
     }
   },
   {
@@ -837,54 +909,6 @@
       "dealKind": "gone-free",
       "firstTimeFree": false,
       "lastChecked": "2026-12-10"
-    }
-  },
-  {
-    "name": "High Lance: Tap to Flap Arcade",
-    "appStoreId": "6824126096",
-    "appStoreUrl": "https://apps.apple.com/us/app/high-lance-tap-to-flap-arcade/id6824126096?uo=4",
-    "developer": "Jim McQuillan",
-    "category": "Games",
-    "price": "Free",
-    "hasIAP": false,
-    "iapVerifiedDate": "2026-12-03",
-    "adsFree": true,
-    "adsCheckMethod": "listing+description",
-    "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/3f/3a/2b/3f3a2bdf-986e-da05-a016-c66adfc38596/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/100x100bb.jpg",
-    "oneLine": "One-button arcade: flap your griffin, unseat rival riders from above and catch them as they parachute down — no ads, no in-app purchases.",
-    "deal": {
-      "dateFound": "2026-12-03",
-      "offer": "Full game FREE (was $2.99): one-button arcade — ride a griffin over floating ledges, unseat rival riders from above and catch them as they parachute down to build a capture streak. Five lands, each ending with a dragon, 15 ranks, Game Center leaderboards and 18 achievements. No ads, no in-app purchases, no tracking. 5.0 stars (2 ratings).",
-      "expiry": "unknown (gone-free price drop — verify before grabbing)",
-      "source": "@freegames",
-      "wasPrice": "$2.99",
-      "dealKind": "gone-free",
-      "firstTimeFree": false,
-      "lastChecked": "2026-12-03"
-    }
-  },
-  {
-    "name": "Stark Kettlebell",
-    "appStoreId": "474762013",
-    "appStoreUrl": "https://apps.apple.com/us/app/stark-kettlebell/id474762013?uo=4",
-    "developer": "Postra AB",
-    "category": "Health & Fitness",
-    "price": "Free",
-    "hasIAP": false,
-    "iapVerifiedDate": "2026-12-02",
-    "adsFree": true,
-    "adsCheckMethod": "listing+description",
-    "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/5c/0f/4d/5c0f4db5-5612-22e0-4891-8e3b67f5665d/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
-    "oneLine": "51 kettlebell exercises in HD video with follow-along workouts, ready-made programs and timers — no ads, no account, no in-app purchases.",
-    "deal": {
-      "dateFound": "2026-12-02",
-      "offer": "Full app FREE (was $4.99): 51 kettlebell exercises in HD video with follow-along workouts, ready-made programs and timers — build your own programs, Tabata/HIIT/circuit timers, Apple Health sync. No ads, no in-app purchases, no account. 4.7 stars (545 ratings).",
-      "expiry": "unknown (gone-free price drop — verify before grabbing)",
-      "source": "@freegames",
-      "wasPrice": "$4.99",
-      "dealKind": "gone-free",
-      "firstTimeFree": false,
-      "lastChecked": "2026-12-02"
     }
   },
   {
@@ -3235,53 +3259,6 @@
     "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/17/93/ba/1793bad8-b95a-380a-2fb9-abfe9e55efb7/AppIcon-1x_U007emarketing-0-5-85-220-0.png/100x100bb.jpg",
     "name": "Relight - Better Photos",
     "oneLine": "Realtime HDR photo/video correction — fixes lighting and exposure, 50+ presets across 8 modes.",
-    "price": "Free"
-  },
-  {
-    "adsCheckMethod": "listing",
-    "adsFree": false,
-    "appStoreId": "1566504157",
-    "appStoreUrl": "https://apps.apple.com/us/app/planet-gravity-simulateorbit/id1566504157",
-    "category": "Entertainment",
-    "deal": {
-      "dateFound": "2026-11-04",
-      "expiry": "unknown (gone-free price drop — verify before grabbing)",
-      "offer": "Full app FREE (was $10.99): physics sandbox — fling asteroids and planets through space and watch gravity shape their orbits, with mission levels. 4.2 stars (54 ratings). Note: the free version is ad-supported; Golden Pass is a paid IAP.",
-      "source": "https://360-reader.com/paid-iphone-apps-gone-free/",
-      "wasPrice": "$10.99",
-      "dealKind": "gone-free",
-      "firstTimeFree": true,
-      "lastChecked": "2026-11-14"
-    },
-    "developer": "Oscar Tsang",
-    "hasIAP": true,
-    "iapVerifiedDate": "2026-11-04",
-    "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/3b/2c/6e/3b2c6e9e-8915-8ef3-7fdc-ab16fb3421fb/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
-    "name": "Planet Gravity - SimulateOrbit",
-    "oneLine": "Physics sandbox — fling asteroids and planets through space and watch gravity shape their orbits.",
-    "price": "Free"
-  },
-  {
-    "adsCheckMethod": "listing",
-    "adsFree": true,
-    "appStoreId": "6740195165",
-    "appStoreUrl": "https://apps.apple.com/us/app/pumli-your-private-agent/id6740195165",
-    "category": "Productivity",
-    "deal": {
-      "dateFound": "2026-11-05",
-      "expiry": "unknown (gone-free price drop — verify before grabbing)",
-      "offer": "Full app FREE (was $9.99): everyday AI assistant for chatting, working with documents and exploring ideas — pick a compatible on-device model for local conversations. 4.7 stars (21 ratings). No in-app purchases.",
-      "source": "https://360-reader.com/paid-iphone-apps-gone-free/",
-      "wasPrice": "$9.99",
-      "dealKind": "gone-free",
-      "firstTimeFree": true
-    },
-    "developer": "ESOTECH LTD",
-    "hasIAP": false,
-    "iapVerifiedDate": "2026-11-05",
-    "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/11/e1/cd/11e1cdfb-cf3b-4755-246a-1e820d6ff9c9/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
-    "name": "Pumli: Your Private Agent",
-    "oneLine": "Everyday AI assistant for chatting, working with documents and exploring ideas — on-device models for local conversations.",
     "price": "Free"
   },
   {
