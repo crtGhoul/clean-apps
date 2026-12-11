@@ -458,5 +458,35 @@
     "name": "4-7-8 Breathe: Focus & Calm",
     "reason": "expired: price back to $1.99 on live US listing (verified 2026-12-10)",
     "dateBlocked": "2026-12-10"
+  },
+  {
+    "name": "High Lance: Tap to Flap Arcade",
+    "reason": "expired: price back up to $1.99 on live US listing (verified 2026-12-11)",
+    "dateBlocked": "2026-12-11"
+  },
+  {
+    "name": "Stark Kettlebell",
+    "reason": "expired: price back up to $4.99 on live US listing (verified 2026-12-11)",
+    "dateBlocked": "2026-12-11"
+  },
+  {
+    "name": "Planet Gravity - SimulateOrbit",
+    "reason": "expired: price back up to $4.99 on live US listing (verified 2026-12-11)",
+    "dateBlocked": "2026-12-11"
+  },
+  {
+    "name": "Pumli: Your Private Agent",
+    "reason": "expired: price back up to $9.99 on live US listing (verified 2026-12-11)",
+    "dateBlocked": "2026-12-11"
+  },
+  {
+    "name": "Chair Yoga for Seniors: SitFit",
+    "reason": "expired: 24h window ended 2026-12-11 ~1:26 AM CT, Lifetime Premium back to $99.99",
+    "dateBlocked": "2026-12-11"
+  },
+  {
+    "name": "NoteCard +: Quick Notes",
+    "reason": "expired: 24h window ended 2026-12-10 ~7:12 AM CT, no extension signal",
+    "dateBlocked": "2026-12-11"
   }
 ]
